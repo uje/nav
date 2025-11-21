@@ -1,5 +1,10 @@
 {
   "buildCommand": "npm run build",
   "outputDirectory": ".svelte-kit/vercel/output",
-  "framework": "sveltekit"
+  "framework": "sveltekit",
+  "functions": {
+    "**/*.func/**": {
+      "runtime": "nodejs20.x"
+    }
+  }
 }
