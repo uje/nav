@@ -12,6 +12,7 @@ description: 如何部署到 Vercel
 
 ```bash
 npm i -g vercel
+```
 
 ### 2. 登录 Vercel
 
