@@ -1,0 +1,139 @@
+# 导航网站
+
+基于 SvelteKit 构建的现代化导航网站,支持服务端渲染和 Vercel 部署。
+
+## 技术栈
+
+- **框架**: SvelteKit 2.x (Svelte 5)
+- **构建工具**: Vite
+- **部署平台**: Vercel
+- **样式**: 原生 CSS + 响应式设计
+- **图标**: Font Awesome 6.4.0
+
+## 功能特性
+
+- ✨ 现代化的 UI 设计,支持渐变色和动画效果
+- 🔍 强大的搜索功能,支持键盘导航
+- 📱 完全响应式设计,适配 PC 和移动端
+- 🎨 波浪动画效果和卡片悬停效果
+- ⚡ 基于 Svelte 5 的响应式状态管理
+- 🚀 支持服务端渲染(SSR)和静态站点生成(SSG)
+
+## 开发
+
+### 安装依赖
+
+```bash
+npm install
+```
+
+### 启动开发服务器
+
+```bash
+npm run dev
+```
+
+访问 `http://localhost:5173` 查看网站。
+
+### 构建生产版本
+
+```bash
+npm run build
+```
+
+### 预览生产版本
+
+```bash
+npm run preview
+```
+
+## 部署到 Vercel
+
+### 方法一: 通过 Vercel CLI
+
+1. 安装 Vercel CLI:
+
+```bash
+npm i -g vercel
+```
+
+2. 部署:
+
+```bash
+vercel
+```
+
+### 方法二: 通过 Git 集成
+
+1. 将代码推送到 GitHub/GitLab/Bitbucket
+2. 在 Vercel 控制台导入项目
+3. Vercel 会自动检测 SvelteKit 并配置构建设置
+
+## 项目结构
+
+```
+nav/
+├── src/
+│   ├── lib/
+│   │   ├── components/      # Svelte 组件
+│   │   │   ├── NavCard.svelte
+│   │   │   ├── NavSection.svelte
+│   │   │   └── Search.svelte
+│   │   └── data/            # 数据文件
+│   │       └── navLinks.js  # 导航链接数据
+│   ├── routes/              # 路由页面
+│   │   ├── +layout.svelte   # 根布局
+│   │   └── +page.svelte     # 首页
+│   ├── app.html             # HTML 模板
+│   └── app.css              # 全局样式
+├── static/                  # 静态资源
+│   ├── images/
+│   └── index.css            # CSS 框架
+├── package.json
+├── svelte.config.js         # SvelteKit 配置
+├── vite.config.js           # Vite 配置
+└── vercel.json              # Vercel 部署配置
+```
+
+## 自定义导航链接
+
+编辑 `src/lib/data/navLinks.js` 文件来添加或修改导航链接:
+
+```javascript
+export const navLinks = [
+  {
+    title: "分类名称",
+    links: [
+      {
+        name: "链接名称",
+        url: "https://example.com",
+        icon: "fa-solid fa-globe", // Font Awesome 图标类名
+      },
+    ],
+  },
+];
+```
+
+## 样式自定义
+
+全局样式定义在 `src/app.css` 中,可以修改 CSS 变量来自定义主题:
+
+```css
+:root {
+  --primary-color: #4facfe;
+  --primary-gradient: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+  --bg-color: #f0f2f5;
+  /* ... 更多变量 */
+}
+```
+
+## 浏览器支持
+
+- Chrome (最新版)
+- Firefox (最新版)
+- Safari (最新版)
+- Edge (最新版)
+
+## License
+
+MIT

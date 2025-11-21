@@ -1,0 +1,11 @@
+// ==================== 导航网站主样式文件 ====================
+// 使用 SASS 模块化架构
+
+// 所有 @use 必须在最前面
+@use "./styles/variables" as *;
+@use "./styles/mixins" as *;
+@use "./styles/base";
+@use "./styles/header";
+@use "./styles/navigation";
+@use "./styles/search";
+@use "./styles/footer";
