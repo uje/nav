@@ -113,11 +113,6 @@ export const navLinks = [
         icon: "fa-brands fa-youtube",
       },
       {
-        name: "Bilibili",
-        url: "https://www.bilibili.com",
-        icon: "fa-brands fa-bilibili",
-      },
-      {
         name: "Disney+",
         url: "https://www.disneyplus.com",
         icon: "fa-brands fa-disney",
