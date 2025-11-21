@@ -54,7 +54,7 @@
     }
 
     @include mobile {
-      width: 100%; // 移动端一行 1 个
+      width: 50%; // 移动端一行 2 个
     }
   }
 }
@@ -166,6 +166,11 @@
   @include tablet {
     height: 90px;
   }
+
+  @include mobile {
+    height: 100px;
+    padding: 10px 8px;
+  }
 }
 
 // 图标包装器（用于 Google Favicon）
@@ -179,6 +184,12 @@
   align-items: center;
   justify-content: center;
   transition: transform 0.3s ease;
+
+  @include mobile {
+    width: 24px;
+    height: 24px;
+    margin-bottom: 8px;
+  }
 }
 
 // Google Favicon 图标
@@ -210,17 +221,28 @@
   position: relative;
   z-index: 3;
   color: #4facfe;
+
+  @include mobile {
+    font-size: 20px;
+    margin-bottom: 8px;
+  }
 }
 
 .nav-text {
   font-size: 14px;
   font-weight: 600;
-  line-height: 1.3;
+  line-height: 1.4;
   color: $text-main;
   transition: transform 0.3s ease, color 0.3s ease;
-  @include text-ellipsis(2);
+  @include text-ellipsis(3);
   position: relative;
   z-index: 3;
+  word-break: break-word;
+
+  @include mobile {
+    font-size: 12px;
+    line-height: 1.3;
+  }
 }
 
 @keyframes wave-rotate {
