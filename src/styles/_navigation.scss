@@ -19,7 +19,6 @@
 }
 
 .main-index {
-  padding-bottom: 80px;
   width: 100%;
 }
 
@@ -75,8 +74,8 @@
   letter-spacing: 0.5px;
 
   @include tablet {
-    font-size: 1.2rem;
-    padding: 8px 16px;
+    font-size: 1.5rem;
+    padding: 12px 16px;
   }
 }
 
@@ -119,6 +118,18 @@
     box-shadow: $shadow-hover;
     border-color: rgba(79, 172, 254, 0.5);
     z-index: 100;
+    cursor: pointer;
+  }
+
+  @include mobile {
+    animation: none !important;
+    opacity: 1 !important;
+    transition: none !important;
+    transform: none !important;
+
+    &:hover {
+      transform: none !important;
+    }
   }
 
   // 展开状态
@@ -196,7 +207,10 @@
 // 卡片展开内容 - 覆盖在行容器上方
 .nav-card-expanded {
   position: absolute;
-  top: 0;
+  // 使用 CSS 变量控制垂直位置，默认 top: 0
+  top: var(--expand-top, 0);
+  bottom: var(--expand-bottom, auto);
+
   // 默认使用 left 定位（左边和中间的卡片）
   left: var(--expand-offset, 0);
   // 宽度等于整个行的宽度
@@ -218,14 +232,19 @@
   -webkit-backdrop-filter: blur(20px);
   transform: scaleX(0);
 
-  // 默认从左向右展开
-  transform-origin: left center;
+  // 默认从左向右展开，垂直方向由变量控制
+  transform-origin: left var(--transform-origin-y, top);
 
   // 从右向左展开（最右边的卡片）- 使用 right 定位
   [data-expand-direction="left"] & {
     left: auto;
     right: var(--expand-right, 0);
-    transform-origin: right center;
+    transform-origin: right var(--transform-origin-y, top);
+  }
+
+  // 从中间向两边展开（中间的卡片）
+  [data-expand-direction="both"] & {
+    transform-origin: center var(--transform-origin-y, top);
   }
 
   @include tablet {

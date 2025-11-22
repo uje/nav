@@ -3,7 +3,7 @@
 
   /**
    * 导航卡片组件
-   * @type {{link: {name: string, url: string, icon: string}, index: number}}
+   * @type {{link: {name: string, url: string, icon: string, description?: string}, index: number}}
    */
   let { link, index } = $props();
 
@@ -111,77 +111,125 @@
     // 获取 row 的完整宽度
     const rowWidth = rowRect.width;
 
-    // 判断卡片是否在行的最右边
-    // 如果卡片的右边缘接近行的右边缘（误差在 10px 内），认为是最右边的卡片
+    // 判断卡片位置
+    const isLeftmost = offsetLeft < 10;
     const cardRight = cardRect.right - rowRect.left;
     const isRightmost = Math.abs(cardRight - rowWidth) < 10;
+    const isMiddle = !isLeftmost && !isRightmost;
+
+    // 垂直方向检测
+    // 假设展开后的高度约为 200px (包括 padding 等)
+    const expandedHeight = 200;
+    const cardBottom = cardRect.bottom;
+    const viewportHeight = window.innerHeight;
+
+    // 如果展开后会超出屏幕底部（留出 20px 缓冲）
+    if (cardBottom + expandedHeight > viewportHeight - 20) {
+      cardElement.style.setProperty("--expand-top", "auto");
+      cardElement.style.setProperty("--expand-bottom", "0");
+      cardElement.style.setProperty("--transform-origin-y", "bottom");
+    } else {
+      cardElement.style.setProperty("--expand-top", "0");
+      cardElement.style.setProperty("--expand-bottom", "auto");
+      cardElement.style.setProperty("--transform-origin-y", "top");
+    }
 
     if (isRightmost) {
       // 最右边的卡片：从右向左展开，右上角对齐
       expandDirection = "left";
-      // 使用 right 定位，从卡片右边缘向左扩展到行左边缘
       const expandWidth = offsetLeft + cardRect.width;
       cardElement.style.setProperty("--expand-right", "0px");
       cardElement.style.setProperty("--row-width", `${expandWidth}px`);
+    } else if (isMiddle) {
+      // 中间的卡片：从中间向两边展开
+      expandDirection = "both";
+      // 依然覆盖整行，但动画原点不同
+      cardElement.style.setProperty("--expand-offset", `-${offsetLeft}px`);
+      cardElement.style.setProperty("--row-width", `${rowWidth}px`);
+
+      // 计算卡片中心相对于行的百分比，让动画从卡片中心开始（可选，目前用 center 即可）
+      // const centerPercent = ((offsetLeft + cardRect.width / 2) / rowWidth) * 100;
+      // cardElement.style.setProperty('--transform-origin', `${centerPercent}% center`);
     } else {
-      // 其他卡片：从左向右展开，左上角对齐
+      // 最左边的卡片（或其他情况）：从左向右展开，左上角对齐
       expandDirection = "right";
-      // 使用 left 定位
       cardElement.style.setProperty("--expand-offset", `-${offsetLeft}px`);
       cardElement.style.setProperty("--row-width", `${rowWidth}px`);
     }
   }
 
   /**
-   * 抓取网站元数据（使用 Open Graph 或其他元标签）
+   * 抓取网站元数据
    */
   async function fetchSiteInfo() {
+    // 如果已经有描述（来自 navLinks.js），直接使用
+    if (link.description) {
+      siteInfo.description = link.description;
+      // 如果没有图片，仍然可以尝试抓取，或者直接使用 favicon
+      if (!siteInfo.image) {
+        siteInfo.image = faviconUrl;
+      }
+      return;
+    }
+
     if (siteInfo.loading || siteInfo.description) return;
 
     siteInfo.loading = true;
 
     try {
-      // 使用代理服务或直接尝试获取（可能会有 CORS 限制）
-      // 这里我们使用一个简单的方法：基于域名生成描述
-      const urlObj = new URL(link.url);
+      // 使用 microlink.io API 获取网站元数据
+      const apiUrl = `https://api.microlink.io?url=${encodeURIComponent(link.url)}`;
+      const response = await fetch(apiUrl);
+      const data = await response.json();
 
-      // 模拟异步加载
-      await new Promise((resolve) => setTimeout(resolve, 300));
+      if (data.status === "success" && data.data) {
+        const { title, description, image, logo } = data.data;
 
-      siteInfo = {
-        ...siteInfo,
-        title: link.name,
-        description: `探索 ${link.name} 提供的精彩内容`,
-        image: faviconUrl,
-        loading: false,
-      };
-    } catch (error) {
-      siteInfo = {
-        ...siteInfo,
-        description: getDescription(link.url),
-        loading: false,
-      };
+        siteInfo.title = title || link.name;
+        siteInfo.description =
+          description || `探索 ${link.name} 提供的精彩内容`;
+        // 优先使用 logo，如果没有则使用 image，最后回退到 favicon
+        siteInfo.image = logo?.url || image?.url || faviconUrl;
+      } else {
+        throw new Error("Failed to fetch metadata");
+      }
+    } catch (e) {
+      console.error("Failed to fetch site info:", e);
+      // 回退方案
+      siteInfo.description = `访问 ${link.name}，发现更多精彩内容。`;
+      siteInfo.image = faviconUrl;
+    } finally {
+      siteInfo.loading = false;
     }
   }
 
   /**
    * 处理鼠标进入
    */
+  /** @type {any} */
+  let hoverTimer;
+
   function handleMouseEnter() {
-    calculateExpandDirection();
-    fetchSiteInfo();
-    isExpanded = true;
+    // 延迟 2 秒显示详情
+    hoverTimer = setTimeout(() => {
+      isExpanded = true;
+      calculateExpandDirection();
+      fetchSiteInfo();
+    }, 2000);
   }
 
   /**
    * 处理鼠标离开
    */
   function handleMouseLeave() {
+    // 清除定时器，防止在 2 秒内移出时仍然展开
+    if (hoverTimer) clearTimeout(hoverTimer);
     isExpanded = false;
   }
 
   onMount(() => {
-    calculateExpandDirection();
+    // 预先计算一次，虽然主要计算在 hover 时进行
+    // calculateExpandDirection();
   });
 </script>
 

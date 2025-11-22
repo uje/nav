@@ -9,8 +9,8 @@
   align-items: center;
   gap: 8px;
   padding: 10px 20px;
-  background: rgba(79, 172, 254, 0.1);
-  border: 1px solid rgba(79, 172, 254, 0.3);
+  background: rgba(102, 126, 234, 0.1);
+  border: 1px solid rgba(102, 126, 234, 0.3);
   border-radius: 24px;
   cursor: pointer;
   transition: $transition-fast;
@@ -22,7 +22,7 @@
 
   i {
     font-size: 16px;
-    color: #4facfe;
+    color: #667eea;
   }
 
   span {
@@ -32,10 +32,10 @@
   }
 
   &:hover {
-    background: rgba(79, 172, 254, 0.2);
-    border-color: rgba(79, 172, 254, 0.5);
+    background: rgba(102, 126, 234, 0.2);
+    border-color: rgba(102, 126, 234, 0.5);
     transform: translateY(-2px);
-    box-shadow: 0 4px 12px rgba(79, 172, 254, 0.2);
+    box-shadow: 0 4px 12px rgba(102, 126, 234, 0.2);
   }
 
   @include tablet {
@@ -87,8 +87,8 @@
   position: absolute;
   top: 0;
   left: 0;
-  width: 100%;
-  height: 100%;
+  width: 100vw;
+  height: 100vh;
   background: rgba(0, 0, 0, 0.6);
   backdrop-filter: blur(8px);
   -webkit-backdrop-filter: blur(8px);
@@ -251,14 +251,14 @@
   &.selected {
     background: linear-gradient(
       135deg,
-      rgba(79, 172, 254, 0.1) 0%,
-      rgba(0, 242, 254, 0.1) 100%
+      rgba(102, 126, 234, 0.1) 0%,
+      rgba(118, 75, 162, 0.1) 100%
     );
     transform: translateX(4px);
   }
 
   &.selected {
-    border-left: 3px solid #4facfe;
+    border-left: 3px solid #667eea;
   }
 
   @include tablet {
@@ -275,7 +275,7 @@
 
 .search-result-icon {
   font-size: 24px;
-  color: #4facfe;
+  color: #667eea;
   min-width: 24px;
   text-align: center;
 

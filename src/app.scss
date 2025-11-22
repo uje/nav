@@ -2,6 +2,7 @@
 // 使用 SASS 模块化架构
 
 // 所有 @use 必须在最前面
+@use "./styles/reset";
 @use "./styles/variables" as *;
 @use "./styles/mixins" as *;
 @use "./styles/base";

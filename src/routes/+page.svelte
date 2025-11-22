@@ -5,9 +5,9 @@
 </script>
 
 <svelte:head>
-  <title>导航</title>
-  <meta name="keywords" content="导航" />
-  <meta name="description" content="导航" />
+  <title>星云导航</title>
+  <meta name="keywords" content="星云导航,导航,网址导航" />
+  <meta name="description" content="星云导航 - 发现互联网优质资源" />
 </svelte:head>
 
 <header>
@@ -15,8 +15,8 @@
     <div class="main">
       <h1 class="logo">
         <a href="/">
-          <img src="/favicon.png" alt="导航" />
-          <span>导航</span>
+          <img src="/favicon.svg" alt="星云导航" />
+          <span>星云导航</span>
         </a>
       </h1>
       <Search />
@@ -44,6 +44,6 @@
 
 <footer class="footer text-center bg-white">
   <div class="container">
-    <span id="hitokoto">@你自己</span>
+    <span id="hitokoto">@星云导航</span>
   </div>
 </footer>
