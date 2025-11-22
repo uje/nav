@@ -6,12 +6,7 @@ export const navLinks = [
   {
     title: "在线影视",
     links: [
-      { name: "低端影视", url: "https://ddys.pro", icon: "fa-solid fa-film" },
-      {
-        name: "电影先生",
-        url: "https://dianying.xyz",
-        icon: "fa-solid fa-user-tie",
-      },
+      { name: "低端影视", url: "https://ddys.mov", icon: "fa-solid fa-film" },
       {
         name: "Kimivod",
         url: "https://kimivod.com",
@@ -71,8 +66,8 @@ export const navLinks = [
         icon: "fa-solid fa-gem",
       },
       {
-        name: "泥巴影院",
-        url: "https://mudvod.tv",
+        name: "泥视频",
+        url: "https://www.nivod.tv",
         icon: "fa-solid fa-earth-americas",
       },
       {
@@ -81,30 +76,30 @@ export const navLinks = [
         icon: "fa-solid fa-circle-play",
       },
       {
-        name: "CN影院",
-        url: "https://www.cnys.tv",
+        name: "看剧吧",
+        url: "https://www.kanjuba.cn",
         icon: "fa-solid fa-dragon",
       },
-      { name: "HOHO TV", url: "https://hoho.tv", icon: "fa-solid fa-star" },
+      { name: "HDmoli", url: "https://hdmoli.pro", icon: "fa-solid fa-star" },
       {
         name: "优视频",
         url: "https://www.uvod.tv",
         icon: "fa-solid fa-thumbs-up",
       },
       {
-        name: "清风影院",
-        url: "https://qingfeng.tv",
+        name: "NO视频",
+        url: "https://www.novipnoad.net",
         icon: "fa-solid fa-wind",
       },
-      { name: "影视TV", url: "https://www.yingshi.tv", icon: "fa-solid fa-tv" },
+      { name: "555影视", url: "https://555yy1.com", icon: "fa-solid fa-tv" },
       {
         name: "瓜子TV",
         url: "https://guazitv.tv",
         icon: "fa-solid fa-seedling",
       },
       {
-        name: "NETFLIX",
-        url: "https://www.netflix.com",
+        name: "哔嘀影视",
+        url: "https://www.bdys01.com",
         icon: "fa-brands fa-youtube",
       },
       {
@@ -118,16 +113,16 @@ export const navLinks = [
         icon: "fa-brands fa-disney",
       },
       {
-        name: "HBO Max",
-        url: "https://www.hbomax.com",
-        icon: "fa-solid fa-h-square",
+        name: "爱奇艺",
+        url: "https://www.iqiyi.com",
+        icon: "fa-solid fa-play",
       },
+      { name: "腾讯视频", url: "https://v.qq.com", icon: "fa-solid fa-video" },
       {
-        name: "Prime Video",
-        url: "https://www.primevideo.com",
-        icon: "fa-brands fa-amazon",
+        name: "bilibili",
+        url: "https://www.bilibili.com",
+        icon: "fa-solid fa-tv",
       },
-      { name: "Hulu", url: "https://www.hulu.com", icon: "fa-solid fa-h" },
     ],
   },
   {
@@ -140,12 +135,12 @@ export const navLinks = [
       },
       {
         name: "电影天堂",
-        url: "https://www.dytt8.net",
+        url: "https://www.dy2018.com",
         icon: "fa-solid fa-download",
       },
       {
-        name: "BT之家",
-        url: "https://www.btbtt.com",
+        name: "BT天堂",
+        url: "https://www.bt-tt.com",
         icon: "fa-solid fa-magnet",
       },
       { name: "6v电影", url: "https://www.6vdy.org", icon: "fa-solid fa-6" },
@@ -155,17 +150,17 @@ export const navLinks = [
         icon: "fa-solid fa-flower-tulip",
       },
       {
-        name: "迅雷电影",
-        url: "https://www.xunleidy.com",
+        name: "迅雷仓",
+        url: "https://www.xunleicang.com",
         icon: "fa-solid fa-bolt",
       },
       {
-        name: "The Pirate Bay",
-        url: "https://thepiratebay.org",
+        name: "BT之家",
+        url: "https://www.btbtt15.com",
         icon: "fa-solid fa-skull-crossbones",
       },
       { name: "1337x", url: "https://1337x.to", icon: "fa-solid fa-1" },
-      { name: "YTS", url: "https://yts.mx", icon: "fa-solid fa-y" },
+      { name: "YTS.MX", url: "https://yts-subs.com", icon: "fa-solid fa-y" },
       {
         name: "TorrentDownloads",
         url: "https://www.torrentdownloads.me",
@@ -178,19 +173,19 @@ export const navLinks = [
       },
       {
         name: "TorrentGalaxy",
-        url: "https://torrentgalaxy.to",
+        url: "https://torrentgalaxy.mx",
         icon: "fa-solid fa-galaxy",
       },
       { name: "Zooqle", url: "https://zooqle.com", icon: "fa-solid fa-z" },
-      { name: "Nyaa", url: "https://nyaa.si", icon: "fa-solid fa-cat" },
+      { name: "Nyaa.si", url: "https://nyaa.iss.one", icon: "fa-solid fa-cat" },
       {
         name: "Rutracker",
-        url: "https://rutracker.org",
+        url: "https://rutracker.net",
         icon: "fa-solid fa-r",
       },
       {
-        name: "Magnetdl",
-        url: "https://www.magnetdl.com",
+        name: "磁力搜索",
+        url: "https://www.cilisousuo.com",
         icon: "fa-solid fa-magnet",
       },
       {
@@ -199,13 +194,13 @@ export const navLinks = [
         icon: "fa-solid fa-layer-group",
       },
       {
-        name: "磁力多",
-        url: "https://ciliduo.com",
+        name: "磁力蜘蛛",
+        url: "https://www.cilizhizhu.com",
         icon: "fa-solid fa-magnifying-glass-plus",
       },
       {
-        name: "BT吃力",
-        url: "https://www.btchili.com",
+        name: "BT搜索",
+        url: "https://www.btsoso.com",
         icon: "fa-solid fa-utensils",
       },
       {
@@ -217,13 +212,13 @@ export const navLinks = [
       { name: "SkrBT", url: "https://skrbt.fun", icon: "fa-solid fa-s" },
       { name: "BTSOW", url: "https://btsow.com", icon: "fa-solid fa-b" },
       {
-        name: "TorrentKitty",
-        url: "https://www.torrentkitty.tv",
+        name: "BT4G",
+        url: "https://bt4g.org",
         icon: "fa-solid fa-cat",
       },
       {
-        name: "RARBG",
-        url: "https://rarbg.to",
+        name: "RARBG镜像",
+        url: "https://rarbgmirror.com",
         icon: "fa-solid fa-file-zipper",
       },
       {
@@ -243,8 +238,8 @@ export const navLinks = [
         icon: "fa-solid fa-comet",
       },
       {
-        name: "PikPak",
-        url: "https://mypikpak.com",
+        name: "阿里云盘",
+        url: "https://www.aliyundrive.com",
         icon: "fa-solid fa-cloud",
       },
     ],
