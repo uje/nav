@@ -204,12 +204,23 @@
   }
 
   /**
+   * 检测是否为移动端
+   * @returns {boolean}
+   */
+  function isMobile() {
+    return window.innerWidth <= 768;
+  }
+
+  /**
    * 处理鼠标进入
    */
   /** @type {any} */
   let hoverTimer;
 
   function handleMouseEnter() {
+    // 移动端不展示详情
+    if (isMobile()) return;
+
     // 延迟 2 秒显示详情
     hoverTimer = setTimeout(() => {
       isExpanded = true;
@@ -222,6 +233,9 @@
    * 处理鼠标离开
    */
   function handleMouseLeave() {
+    // 移动端不需要处理
+    if (isMobile()) return;
+
     // 清除定时器，防止在 2 秒内移出时仍然展开
     if (hoverTimer) clearTimeout(hoverTimer);
     isExpanded = false;
