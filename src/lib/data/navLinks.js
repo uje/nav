@@ -7,10 +7,10 @@ export const navLinks = [
     title: "在线影视",
     links: [
       {
-        name: "低端影视",
-        url: "https://ddys.mov",
+        name: "ZRF影视",
+        url: "https://zrf.me",
         description:
-          "低端影视 - 超清在线视频网站，提供最新高清电影、电视剧在线观看。",
+          "ZRF影视 - 免费视频搜索聚合平台，内置超过10个资源站，界面简洁操作便捷。",
         icon: "fa-solid fa-film",
       },
       {
@@ -21,31 +21,24 @@ export const navLinks = [
         icon: "fa-solid fa-play-circle",
       },
       {
-        name: "在线之家",
-        url: "https://zxzj.site",
-        description:
-          "在线之家 - 免费在线观看最新高清电影电视剧，更新速度快，播放流畅。",
-        icon: "fa-solid fa-house-chimney",
+        name: "NO视频",
+        url: "https://www.novipnoad.com",
+        description: "NO视频 - 免费在线观看高清电影电视剧，无广告干扰。",
+        icon: "fa-solid fa-play",
       },
       {
         name: "厂长资源",
-        url: "https://czzy.site",
+        url: "https://www.czspp.com",
         description:
-          "厂长资源官网分享！提供最新高清电影、电视剧、动漫、综艺免费在线观看。",
+          "厂长资源 - 提供最新高清电影、电视剧、动漫、综艺免费在线观看。",
         icon: "fa-solid fa-warehouse",
       },
       {
         name: "努努影院",
-        url: "https://www.nnyy.in",
+        url: "https://nnyy.in",
         description:
           "努努影院提供最新高清电影、电视剧、动漫、综艺免费在线观看。",
         icon: "fa-solid fa-video",
-      },
-      {
-        name: "Libvio",
-        url: "https://libvio.fun",
-        description: "Libvio - 这里的影视最精彩，提供最新高清影视资源。",
-        icon: "fa-solid fa-book-open",
       },
       {
         name: "大师兄影视",
@@ -62,14 +55,15 @@ export const navLinks = [
       },
       {
         name: "茶杯狐",
-        url: "https://cupfox.com",
+        url: "https://cupfox.app",
         description: "茶杯狐 Cupfox - 努力让找电影变得简单。聚合全网影视资源。",
         icon: "fa-solid fa-mug-hot",
       },
       {
-        name: "片库",
-        url: "https://pianku.tv",
-        description: "片库 - 在线播放最新高清电影、电视剧、动漫、综艺。",
+        name: "片库网",
+        url: "https://pianku.li",
+        description:
+          "片库网 - 聚合全网高清影视资源，每日更新最新电影剧集动漫。",
         icon: "fa-solid fa-layer-group",
       },
       {
@@ -99,17 +93,17 @@ export const navLinks = [
         icon: "fa-solid fa-sailboat",
       },
       {
-        name: "小宝影院",
-        url: "https://xiaobao.tv",
-        description: "小宝影院 - 免费在线观看高清电影、电视剧、动漫。",
+        name: "黑夜影视",
+        url: "https://darkvod.com",
+        description:
+          "黑夜影视 - 提供海量电影、电视剧、动漫资源，支持多清晰度在线播放。",
         icon: "fa-solid fa-gem",
       },
       {
         name: "泥视频",
-        url: "https://nivod.tv",
-        description:
-          "泥视频 - 海外华人在线视频媒体平台，海量高清视频在线观看。",
-        icon: "fa-solid fa-water",
+        url: "https://www.nivod.cc",
+        description: "泥视频 - 海外华人在线影院，提供最新高清电影、电视剧。",
+        icon: "fa-solid fa-circle-play",
       },
       {
         name: "欧乐影院",
@@ -118,16 +112,17 @@ export const navLinks = [
         icon: "fa-solid fa-music",
       },
       {
-        name: "看剧吧",
-        url: "https://kanjuba.com",
-        description: "看剧吧 - 聚合全网最新最热电视剧、电影、综艺、动漫。",
-        icon: "fa-solid fa-eye",
+        name: "爱奇艺国际版",
+        url: "https://www.iq.com",
+        description:
+          "iQIYI - 观看亚洲热门电视剧、电影、综艺和动漫，提供多语言字幕。",
+        icon: "fa-solid fa-play-circle",
       },
       {
-        name: "HDmoli",
-        url: "https://www.hdmoli.com",
-        description: "HDmoli - 专注于高清影视资源的分享与交流。",
-        icon: "fa-solid fa-film",
+        name: "奈飞工厂",
+        url: "https://www.netflixgc.com",
+        description: "奈飞工厂 - 免费观看 Netflix 热门剧集和电影，高清流畅。",
+        icon: "fa-solid fa-industry",
       },
       {
         name: "优视频",
@@ -136,22 +131,11 @@ export const navLinks = [
         icon: "fa-solid fa-play",
       },
       {
-        name: "NO视频",
-        url: "https://www.novipnoad.com",
-        description: "NO视频 - 无广告在线视频观看，专注日剧、韩剧。",
-        icon: "fa-solid fa-ban",
-      },
-      {
-        name: "555影视",
-        url: "https://555dy.com",
-        description: "555影视 - 免费在线观看最新高清电影、电视剧。",
-        icon: "fa-solid fa-video",
-      },
-      {
         name: "瓜子TV",
-        url: "https://guazitv.tv",
-        description: "瓜子TV - 澳新华人首选在线视频网站。",
-        icon: "fa-solid fa-seedling",
+        url: "https://www.guazitv.tv",
+        description:
+          "瓜子TV - 澳新华人在线视频分享平台，海量高清视频在线观看。",
+        icon: "fa-solid fa-tv",
       },
       {
         name: "哔嘀影视",
@@ -196,6 +180,25 @@ export const navLinks = [
         description: "Paramount+ - 派拉蒙流媒体服务，提供海量电影和剧集。",
         icon: "fa-solid fa-mountain",
       },
+      {
+        name: "Auete影视",
+        url: "https://auete.com",
+        description: "Auete影视 - 界面简洁无广告，专注于高清影视资源在线观看。",
+        icon: "fa-solid fa-film",
+      },
+      {
+        name: "电影先生",
+        url: "https://dianying.im",
+        description:
+          "电影先生 - 提供最新电影、电视剧、动漫、综艺的高清在线观看。",
+        icon: "fa-solid fa-user-tie",
+      },
+      {
+        name: "COKEMV",
+        url: "https://cokemv.me",
+        description: "COKEMV - 界面简洁、播放流畅的在线影视网站。",
+        icon: "fa-solid fa-film",
+      },
     ],
   },
   {
@@ -214,26 +217,27 @@ export const navLinks = [
         icon: "fa-solid fa-tv",
       },
       {
-        name: "RARBG",
-        url: "https://rarbg.to",
-        description: "RARBG - 高质量影视资源发布站（镜像/备份）。",
-        icon: "fa-solid fa-file-video",
+        name: "RARBG Proxy",
+        url: "https://www.rarbgproxy.to",
+        description: "RARBG Proxy - RARBG 的代理镜像站点。",
+        icon: "fa-solid fa-film",
       },
       {
-        name: "Torrentz2",
-        url: "https://torrentz2eu.org",
-        description: "Torrentz2 - 快速高效的 BT 种子元搜索引擎。",
+        name: "Torrends.to",
+        url: "https://torrends.to",
+        description:
+          "Torrends.to - 强大的 BT 种子元搜索引擎，聚合多个站点结果。",
         icon: "fa-solid fa-search",
       },
       {
         name: "KickassTorrents",
-        url: "https://kat.am",
-        description: "KickassTorrents - 经典的 BT 种子下载站（镜像）。",
+        url: "https://katcr.to",
+        description: "KickassTorrents - 经典的 BT 种子下载站（最新镜像）。",
         icon: "fa-solid fa-k",
       },
       {
         name: "TorLock",
-        url: "https://www.torlock.com",
+        url: "https://www.torlock-official.live",
         description: "TorLock - 专注于无假种子的 BT 下载站。",
         icon: "fa-solid fa-lock",
       },
@@ -256,28 +260,10 @@ export const navLinks = [
         icon: "fa-solid fa-film",
       },
       {
-        name: "TorrentDownloads",
-        url: "https://www.torrentdownloads.me",
-        description: "TorrentDownloads - 老牌BT种子下载站。",
-        icon: "fa-solid fa-download",
-      },
-      {
         name: "LimeTorrents",
-        url: "https://www.limetorrents.pro",
-        description: "LimeTorrents - 经过验证的BT种子下载站。",
+        url: "https://www.limetorrents.lol",
+        description: "LimeTorrents - 经过验证的BT种子下载站（官方镜像）。",
         icon: "fa-solid fa-lemon",
-      },
-      {
-        name: "TorrentGalaxy",
-        url: "https://torrentgalaxy.to",
-        description: "TorrentGalaxy - 活跃的BT资源社区。",
-        icon: "fa-solid fa-galaxy",
-      },
-      {
-        name: "Zooqle",
-        url: "https://zooqle.com",
-        description: "Zooqle - 拥有庞大数据库的BT搜索引擎。",
-        icon: "fa-solid fa-paw",
       },
       {
         name: "Nyaa.si",
@@ -286,15 +272,16 @@ export const navLinks = [
         icon: "fa-solid fa-cat",
       },
       {
-        name: "Rutracker",
-        url: "https://rutracker.org",
-        description: "Rutracker - 俄罗斯最大的BT资源论坛，资源极其丰富。",
-        icon: "fa-solid fa-server",
+        name: "FitGirl Repacks",
+        url: "https://fitgirl-repacks.site",
+        description: "FitGirl Repacks - 知名的高压缩游戏下载站。",
+        icon: "fa-solid fa-gamepad",
       },
       {
-        name: "磁力搜索",
-        url: "https://clss.one",
-        description: "磁力搜索 - 快速搜索全网磁力链接。",
+        name: "老王磁力",
+        url: "https://laowang.icu",
+        description:
+          "老王磁力 - 专业的磁力链接搜索引擎，索引全球最新热门BT种子。",
         icon: "fa-solid fa-magnet",
       },
       {
@@ -304,26 +291,14 @@ export const navLinks = [
         icon: "fa-solid fa-layer-group",
       },
       {
-        name: "磁力蜘蛛",
-        url: "https://www.cilizhizhu.com",
-        description: "磁力蜘蛛 - 强大的磁力链接搜索引擎。",
-        icon: "fa-solid fa-spider",
-      },
-      {
-        name: "BT搜索",
-        url: "https://www.btsearch.site",
-        description: "BT搜索 - 简单好用的BT资源搜索工具。",
-        icon: "fa-solid fa-search",
-      },
-      {
         name: "磁力猫",
-        url: "https://www.cilimao.cc",
+        url: "https://cilimao.click",
         description: "磁力猫 - 干净无广告的磁力搜索。",
         icon: "fa-solid fa-cat",
       },
       {
         name: "磁力狗",
-        url: "https://www.ciligou.app",
+        url: "https://ciligou.app",
         description: "磁力狗 - 实时更新的磁力链接索引。",
         icon: "fa-solid fa-dog",
       },
@@ -352,12 +327,6 @@ export const navLinks = [
         icon: "fa-solid fa-mirror",
       },
       {
-        name: "EZTV",
-        url: "https://eztv.re",
-        description: "EZTV - 专注于电视剧资源的BT站。",
-        icon: "fa-solid fa-tv",
-      },
-      {
         name: "qBittorrent",
         url: "https://www.qbittorrent.org",
         description: "qBittorrent - 免费开源的BitTorrent客户端，无广告。",
@@ -380,6 +349,43 @@ export const navLinks = [
         url: "https://www.aliyundrive.com",
         description: "阿里云盘 - 速度快、不限速的云存储服务。",
         icon: "fa-solid fa-cloud",
+      },
+      {
+        name: "BTDigg",
+        url: "https://btdig.com",
+        description:
+          "BTDigg - 强大的 DHT 磁力搜索引擎，无需 tracker 即可搜索。",
+        icon: "fa-solid fa-magnifying-glass",
+      },
+      {
+        name: "GloDLS",
+        url: "https://glodls.to",
+        description: "GloDLS - 全球知名的综合性 BT 资源下载站。",
+        icon: "fa-solid fa-globe",
+      },
+      {
+        name: "Snowfl",
+        url: "https://snowfl.com",
+        description: "Snowfl - 极简风格的 BT 种子元搜索引擎，无广告。",
+        icon: "fa-solid fa-snowflake",
+      },
+      {
+        name: "Veoble",
+        url: "https://veoble.com",
+        description: "Veoble - 界面类似 Google 的 BT 种子搜索引擎。",
+        icon: "fa-brands fa-google",
+      },
+      {
+        name: "BT4G Proxy",
+        url: "https://bt4gprx.com",
+        description: "BT4G Proxy - BT4G 的代理镜像站点。",
+        icon: "fa-solid fa-network-wired",
+      },
+      {
+        name: "MagnetDL",
+        url: "http://www.magnetdl.com",
+        description: "MagnetDL - 简洁快速的磁力链接搜索引擎。",
+        icon: "fa-solid fa-magnet",
       },
     ],
   },
@@ -433,14 +439,15 @@ export const navLinks = [
         icon: "fa-solid fa-search",
       },
       {
-        name: "文心一言",
-        url: "https://yiyan.baidu.com",
-        description: "文心一言 - 百度推出的知识增强大语言模型。",
-        icon: "fa-solid fa-comment-dots",
+        name: "DeepSeek",
+        url: "https://www.deepseek.com",
+        description:
+          "DeepSeek - 强大的国产开源通用 AI 平台，具备强大的推理和搜索能力。",
+        icon: "fa-solid fa-brain",
       },
       {
-        name: "通义千问",
-        url: "https://tongyi.aliyun.com",
+        name: "千问",
+        url: "https://www.qianwen.com",
         description: "通义千问 - 阿里云推出的大语言模型，功能丰富。",
         icon: "fa-solid fa-comments",
       },
@@ -481,21 +488,21 @@ export const navLinks = [
         icon: "fa-solid fa-pen-nib",
       },
       {
-        name: "Jasper",
-        url: "https://www.jasper.ai",
-        description: "Jasper - 专为营销人员设计的 AI 写作工具。",
+        name: "Writesonic",
+        url: "https://writesonic.com",
+        description: "Writesonic - AI 写作助手，用于营销文案和博客文章创作。",
         icon: "fa-solid fa-pen-fancy",
       },
       {
-        name: "Copy.ai",
-        url: "https://www.copy.ai",
-        description: "Copy.ai - 快速生成营销文案的 AI 工具。",
+        name: "Rytr",
+        url: "https://rytr.me",
+        description: "Rytr - 经济实惠的 AI 写作助手，支持多种用例。",
         icon: "fa-solid fa-copy",
       },
       {
-        name: "Runway",
-        url: "https://runwayml.com",
-        description: "Runway - 强大的 AI 视频编辑和生成工具。",
+        name: "Pictory",
+        url: "https://pictory.ai",
+        description: "Pictory - 自动将长视频转换为短视频的 AI 工具。",
         icon: "fa-solid fa-video",
       },
       {
@@ -505,10 +512,10 @@ export const navLinks = [
         icon: "fa-solid fa-microphone-lines",
       },
       {
-        name: "Synthesia",
-        url: "https://www.synthesia.io",
-        description: "Synthesia - 创建 AI 虚拟人视频的平台。",
-        icon: "fa-solid fa-user-tie",
+        name: "Descript",
+        url: "https://www.descript.com",
+        description: "Descript - 像编辑文档一样编辑音频和视频的 AI 工具。",
+        icon: "fa-solid fa-microphone-lines",
       },
       {
         name: "Hugging Face",
@@ -517,10 +524,10 @@ export const navLinks = [
         icon: "fa-solid fa-face-smile",
       },
       {
-        name: "Replicate",
-        url: "https://replicate.com",
-        description: "Replicate - 在云端运行开源机器学习模型。",
-        icon: "fa-solid fa-cloud",
+        name: "Civitai",
+        url: "https://civitai.com",
+        description: "Civitai - AI 艺术生成模型分享社区。",
+        icon: "fa-solid fa-images",
       },
       {
         name: "Leonardo.ai",

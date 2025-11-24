@@ -3,7 +3,7 @@
 
   /**
    * 导航卡片组件
-   * @type {{link: {name: string, url: string, icon: string, description?: string}, index: number}}
+   * @type {{link: {name: string, url: string, icon: string, iconUrl?: string, description?: string}, index: number}}
    */
   let { link, index } = $props();
 
@@ -47,21 +47,15 @@
   };
 
   const domain = getDomain(link.url);
-  const faviconUrl = `https://www.google.com/s2/favicons?domain=${domain}&sz=64`;
+  // 优先使用上传到图床的图标，如果没有则使用 Google Favicon 服务
+  const faviconUrl =
+    link.iconUrl || `https://www.google.com/s2/favicons?domain=${domain}&sz=64`;
 
   /**
    * 处理图片加载错误
    */
   function handleImageError() {
-    console.log(
-      "Favicon error for:",
-      link.name,
-      "Setting faviconLoaded to false"
-    );
-    // 使用赋值触发响应式更新
     faviconLoaded = false;
-    // 强制触发重新渲染
-    console.log("faviconLoaded is now:", faviconLoaded);
   }
 
   /**
@@ -70,23 +64,10 @@
    */
   function handleImageLoad(e) {
     const img = /** @type {HTMLImageElement} */ (e.target);
-    console.log(
-      "Favicon loaded for:",
-      link.name,
-      `Size: ${img.naturalWidth}x${img.naturalHeight}`
-    );
     // Google Favicon 服务对于无效域名会返回一个很小的占位图
     // 如果图片太小（小于 16x16），认为加载失败
     if (img.naturalWidth < 16 || img.naturalHeight < 16) {
-      console.log(
-        "Favicon too small for:",
-        link.name,
-        `${img.naturalWidth}x${img.naturalHeight}`
-      );
       faviconLoaded = false;
-      console.log("faviconLoaded is now:", faviconLoaded);
-    } else {
-      console.log("Favicon OK for:", link.name);
     }
   }
 
@@ -221,6 +202,9 @@
     // 移动端不展示详情
     if (isMobile()) return;
 
+    // 清除可能存在的旧定时器
+    if (hoverTimer) clearTimeout(hoverTimer);
+
     // 延迟 2 秒显示详情
     hoverTimer = setTimeout(() => {
       isExpanded = true;
@@ -237,7 +221,10 @@
     if (isMobile()) return;
 
     // 清除定时器，防止在 2 秒内移出时仍然展开
-    if (hoverTimer) clearTimeout(hoverTimer);
+    if (hoverTimer) {
+      clearTimeout(hoverTimer);
+      hoverTimer = null;
+    }
     isExpanded = false;
   }
 

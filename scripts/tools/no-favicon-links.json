@@ -1,0 +1,722 @@
+[
+  {
+    "category": "在线影视",
+    "name": "低端影视",
+    "url": "https://ddys.mov",
+    "domain": "ddys.mov",
+    "icon": "fa-solid fa-film",
+    "description": "低端影视 - 超清在线视频网站，提供最新高清电影、电视剧在线观看。"
+  },
+  {
+    "category": "在线影视",
+    "name": "Kimivod",
+    "url": "https://kimivod.com",
+    "domain": "kimivod.com",
+    "icon": "fa-solid fa-play-circle",
+    "description": "Kimivod，追劇首選高清線上影片免費看，涵蓋電影、電視劇、動漫、綜藝、陸劇、韓劇、美劇、台劇、日劇、BL、泰劇、紀錄片等影視節目！"
+  },
+  {
+    "category": "在线影视",
+    "name": "在线之家",
+    "url": "https://zxzj.site",
+    "domain": "zxzj.site",
+    "icon": "fa-solid fa-house-chimney",
+    "description": "在线之家 - 免费在线观看最新高清电影电视剧，更新速度快，播放流畅。"
+  },
+  {
+    "category": "在线影视",
+    "name": "厂长资源",
+    "url": "https://www.cz4k.com",
+    "domain": "www.cz4k.com",
+    "icon": "fa-solid fa-warehouse",
+    "description": "厂长资源官网分享！提供最新高清电影、电视剧、动漫、综艺免费在线观看。"
+  },
+  {
+    "category": "在线影视",
+    "name": "努努影院",
+    "url": "https://nnyy.in",
+    "domain": "nnyy.in",
+    "icon": "fa-solid fa-video",
+    "description": "努努影院提供最新高清电影、电视剧、动漫、综艺免费在线观看。"
+  },
+  {
+    "category": "在线影视",
+    "name": "Libvio",
+    "url": "https://libvio.fun",
+    "domain": "libvio.fun",
+    "icon": "fa-solid fa-book-open",
+    "description": "Libvio - 这里的影视最精彩，提供最新高清影视资源。"
+  },
+  {
+    "category": "在线影视",
+    "name": "大师兄影视",
+    "url": "https://dsxys.com",
+    "domain": "dsxys.com",
+    "icon": "fa-solid fa-user-ninja",
+    "description": "大师兄影视(dsxys.com)是一家免费全球影视资源在线观看平台。"
+  },
+  {
+    "category": "在线影视",
+    "name": "独播库",
+    "url": "https://www.dbku.tv",
+    "domain": "www.dbku.tv",
+    "icon": "fa-solid fa-tv",
+    "description": "独播库 - 专注于提供最新好看的电视剧，高清流畅播放。"
+  },
+  {
+    "category": "在线影视",
+    "name": "茶杯狐",
+    "url": "https://cupfox.com",
+    "domain": "cupfox.com",
+    "icon": "fa-solid fa-mug-hot",
+    "description": "茶杯狐 Cupfox - 努力让找电影变得简单。聚合全网影视资源。"
+  },
+  {
+    "category": "在线影视",
+    "name": "片库",
+    "url": "https://pianku.tv",
+    "domain": "pianku.tv",
+    "icon": "fa-solid fa-layer-group",
+    "description": "片库 - 在线播放最新高清电影、电视剧、动漫、综艺。"
+  },
+  {
+    "category": "在线影视",
+    "name": "剧迷",
+    "url": "https://gimy.tv",
+    "domain": "gimy.tv",
+    "icon": "fa-solid fa-clapperboard",
+    "description": "This website is using a security service to protect itself from online attacks. The action you just performed triggered the security solution. There are several actions that could trigger this block including submitting a certain word or phrase, a SQL command or malformed data."
+  },
+  {
+    "category": "在线影视",
+    "name": "注视影视",
+    "url": "https://gaze.run",
+    "domain": "gaze.run",
+    "icon": "fa-solid fa-eye",
+    "description": "流畅简洁的观影体验，高清热门剧、番剧、冷门电影免费在线观看，尽享优质影视内容。"
+  },
+  {
+    "category": "在线影视",
+    "name": "奈飞工厂",
+    "url": "https://netflixgc.com",
+    "domain": "netflixgc.com",
+    "icon": "fa-solid fa-industry",
+    "description": "Verifying you are human. This may take a few seconds."
+  },
+  {
+    "category": "在线影视",
+    "name": "爱一帆",
+    "url": "https://www.iyf.tv",
+    "domain": "www.iyf.tv",
+    "icon": "fa-solid fa-sailboat",
+    "description": "爱一帆 - 海外华人首选在线视频平台，提供最新热门影视剧。"
+  },
+  {
+    "category": "在线影视",
+    "name": "小宝影院",
+    "url": "https://xiaobao.tv",
+    "domain": "xiaobao.tv",
+    "icon": "fa-solid fa-gem",
+    "description": "小宝影院 - 免费在线观看高清电影、电视剧、动漫。"
+  },
+  {
+    "category": "在线影视",
+    "name": "泥视频",
+    "url": "https://nivod.tv",
+    "domain": "nivod.tv",
+    "icon": "fa-solid fa-water",
+    "description": "泥视频 - 海外华人在线视频媒体平台，海量高清视频在线观看。"
+  },
+  {
+    "category": "在线影视",
+    "name": "欧乐影院",
+    "url": "https://www.olevod.com",
+    "domain": "www.olevod.com",
+    "icon": "fa-solid fa-music",
+    "description": "欧乐影院 - 面向海外华人的在线视频媒体平台。"
+  },
+  {
+    "category": "在线影视",
+    "name": "看剧吧",
+    "url": "https://kanjuba.com",
+    "domain": "kanjuba.com",
+    "icon": "fa-solid fa-eye",
+    "description": "看剧吧 - 聚合全网最新最热电视剧、电影、综艺、动漫。"
+  },
+  {
+    "category": "在线影视",
+    "name": "HDmoli",
+    "url": "https://www.hdmoli.com",
+    "domain": "www.hdmoli.com",
+    "icon": "fa-solid fa-film",
+    "description": "HDmoli - 专注于高清影视资源的分享与交流。"
+  },
+  {
+    "category": "在线影视",
+    "name": "优视频",
+    "url": "https://www.uvod.tv",
+    "domain": "www.uvod.tv",
+    "icon": "fa-solid fa-play",
+    "description": "优视频 - 海外华人在线视频平台，提供高清流畅的观看体验。"
+  },
+  {
+    "category": "在线影视",
+    "name": "NO视频",
+    "url": "https://www.novipnoad.com",
+    "domain": "www.novipnoad.com",
+    "icon": "fa-solid fa-ban",
+    "description": "NO视频 - 无广告在线视频观看，专注日剧、韩剧。"
+  },
+  {
+    "category": "在线影视",
+    "name": "555影视",
+    "url": "https://555dy.com",
+    "domain": "555dy.com",
+    "icon": "fa-solid fa-video",
+    "description": "555影视 - 免费在线观看最新高清电影、电视剧。"
+  },
+  {
+    "category": "在线影视",
+    "name": "瓜子TV",
+    "url": "https://guazitv.tv",
+    "domain": "guazitv.tv",
+    "icon": "fa-solid fa-seedling",
+    "description": "瓜子TV - 澳新华人首选在线视频网站。"
+  },
+  {
+    "category": "在线影视",
+    "name": "哔嘀影视",
+    "url": "https://www.bdys.me",
+    "domain": "www.bdys.me",
+    "icon": "fa-solid fa-b",
+    "description": "哔嘀影视 - 免费高清影视在线观看，资源丰富。"
+  },
+  {
+    "category": "在线影视",
+    "name": "Netflix",
+    "url": "https://www.netflix.com",
+    "domain": "www.netflix.com",
+    "icon": "fa-solid fa-n",
+    "description": "Netflix - 全球领先的流媒体娱乐服务，提供海量电影和剧集。"
+  },
+  {
+    "category": "在线影视",
+    "name": "HBO Max",
+    "url": "https://www.max.com",
+    "domain": "www.max.com",
+    "icon": "fa-solid fa-h",
+    "description": "HBO Max - 汇聚 HBO、华纳兄弟等顶级影视内容的流媒体平台。"
+  },
+  {
+    "category": "在线影视",
+    "name": "Amazon Prime Video",
+    "url": "https://www.primevideo.com",
+    "domain": "www.primevideo.com",
+    "icon": "fa-brands fa-amazon",
+    "description": "Amazon Prime Video - 亚马逊推出的视频点播服务，原创剧集丰富。"
+  },
+  {
+    "category": "在线影视",
+    "name": "Hulu",
+    "url": "https://www.hulu.com",
+    "domain": "www.hulu.com",
+    "icon": "fa-solid fa-u",
+    "description": "Hulu - 提供当季热播美剧和丰富电影资源的流媒体服务。"
+  },
+  {
+    "category": "在线影视",
+    "name": "Apple TV+",
+    "url": "https://tv.apple.com",
+    "domain": "tv.apple.com",
+    "icon": "fa-brands fa-apple",
+    "description": "Apple TV+ - 苹果推出的原创流媒体服务，画质精良。"
+  },
+  {
+    "category": "在线影视",
+    "name": "Paramount+",
+    "url": "https://www.paramountplus.com",
+    "domain": "www.paramountplus.com",
+    "icon": "fa-solid fa-mountain",
+    "description": "Paramount+ - 派拉蒙流媒体服务，提供海量电影和剧集。"
+  },
+  {
+    "category": "影视下载",
+    "name": "The Pirate Bay",
+    "url": "https://thepiratebay.org",
+    "domain": "thepiratebay.org",
+    "icon": "fa-solid fa-skull-crossbones",
+    "description": "The Pirate Bay - 世界最著名的 BT 种子分享网站。"
+  },
+  {
+    "category": "影视下载",
+    "name": "EZTV",
+    "url": "https://eztv.re",
+    "domain": "eztv.re",
+    "icon": "fa-solid fa-tv",
+    "description": "EZTV - 专注于欧美电视剧集的 BT 下载站。"
+  },
+  {
+    "category": "影视下载",
+    "name": "RARBG",
+    "url": "https://rarbg.to",
+    "domain": "rarbg.to",
+    "icon": "fa-solid fa-file-video",
+    "description": "RARBG - 高质量影视资源发布站（镜像/备份）。"
+  },
+  {
+    "category": "影视下载",
+    "name": "Torrentz2",
+    "url": "https://torrentz2eu.org",
+    "domain": "torrentz2eu.org",
+    "icon": "fa-solid fa-search",
+    "description": "Torrentz2 - 快速高效的 BT 种子元搜索引擎。"
+  },
+  {
+    "category": "影视下载",
+    "name": "KickassTorrents",
+    "url": "https://kat.am",
+    "domain": "kat.am",
+    "icon": "fa-solid fa-k",
+    "description": "KickassTorrents - 经典的 BT 种子下载站（镜像）。"
+  },
+  {
+    "category": "影视下载",
+    "name": "TorLock",
+    "url": "https://www.torlock.com",
+    "domain": "www.torlock.com",
+    "icon": "fa-solid fa-lock",
+    "description": "TorLock - 专注于无假种子的 BT 下载站。"
+  },
+  {
+    "category": "影视下载",
+    "name": "音范丝",
+    "url": "https://www.yinfans.me",
+    "domain": "www.yinfans.me",
+    "icon": "fa-solid fa-music",
+    "description": "音范丝 - 精选4K蓝光原盘电影下载，高品质影迷聚集地。"
+  },
+  {
+    "category": "影视下载",
+    "name": "1337x",
+    "url": "https://1337x.to",
+    "domain": "1337x.to",
+    "icon": "fa-solid fa-magnifying-glass",
+    "description": "1337x - 全球知名的BT种子搜索引擎，资源种类丰富。"
+  },
+  {
+    "category": "影视下载",
+    "name": "YTS.MX",
+    "url": "https://yts.mx",
+    "domain": "yts.mx",
+    "icon": "fa-solid fa-film",
+    "description": "YTS.MX - 专注于高清电影压制，体积小画质好。"
+  },
+  {
+    "category": "影视下载",
+    "name": "TorrentDownloads",
+    "url": "https://www.torrentdownloads.me",
+    "domain": "www.torrentdownloads.me",
+    "icon": "fa-solid fa-download",
+    "description": "TorrentDownloads - 老牌BT种子下载站。"
+  },
+  {
+    "category": "影视下载",
+    "name": "LimeTorrents",
+    "url": "https://www.limetorrents.pro",
+    "domain": "www.limetorrents.pro",
+    "icon": "fa-solid fa-lemon",
+    "description": "LimeTorrents - 经过验证的BT种子下载站。"
+  },
+  {
+    "category": "影视下载",
+    "name": "TorrentGalaxy",
+    "url": "https://torrentgalaxy.to",
+    "domain": "torrentgalaxy.to",
+    "icon": "fa-solid fa-galaxy",
+    "description": "TorrentGalaxy - 活跃的BT资源社区。"
+  },
+  {
+    "category": "影视下载",
+    "name": "Zooqle",
+    "url": "https://zooqle.com",
+    "domain": "zooqle.com",
+    "icon": "fa-solid fa-paw",
+    "description": "Zooqle - 拥有庞大数据库的BT搜索引擎。"
+  },
+  {
+    "category": "影视下载",
+    "name": "Nyaa.si",
+    "url": "https://nyaa.si",
+    "domain": "nyaa.si",
+    "icon": "fa-solid fa-cat",
+    "description": "Nyaa.si - 最大的动漫BT资源站。"
+  },
+  {
+    "category": "影视下载",
+    "name": "Rutracker",
+    "url": "https://rutracker.org",
+    "domain": "rutracker.org",
+    "icon": "fa-solid fa-server",
+    "description": "Rutracker - 俄罗斯最大的BT资源论坛，资源极其丰富。"
+  },
+  {
+    "category": "影视下载",
+    "name": "磁力搜索",
+    "url": "https://clss.one",
+    "domain": "clss.one",
+    "icon": "fa-solid fa-magnet",
+    "description": "磁力搜索 - 快速搜索全网磁力链接。"
+  },
+  {
+    "category": "影视下载",
+    "name": "聚BT",
+    "url": "https://jubt.net",
+    "domain": "jubt.net",
+    "icon": "fa-solid fa-layer-group",
+    "description": "聚BT - 聚合多个BT搜索引擎的结果。"
+  },
+  {
+    "category": "影视下载",
+    "name": "磁力蜘蛛",
+    "url": "https://www.cilizhizhu.com",
+    "domain": "www.cilizhizhu.com",
+    "icon": "fa-solid fa-spider",
+    "description": "磁力蜘蛛 - 强大的磁力链接搜索引擎。"
+  },
+  {
+    "category": "影视下载",
+    "name": "BT搜索",
+    "url": "https://www.btsearch.site",
+    "domain": "www.btsearch.site",
+    "icon": "fa-solid fa-search",
+    "description": "BT搜索 - 简单好用的BT资源搜索工具。"
+  },
+  {
+    "category": "影视下载",
+    "name": "磁力猫",
+    "url": "https://www.cilimao.cc",
+    "domain": "www.cilimao.cc",
+    "icon": "fa-solid fa-cat",
+    "description": "磁力猫 - 干净无广告的磁力搜索。"
+  },
+  {
+    "category": "影视下载",
+    "name": "磁力狗",
+    "url": "https://www.ciligou.app",
+    "domain": "www.ciligou.app",
+    "icon": "fa-solid fa-dog",
+    "description": "磁力狗 - 实时更新的磁力链接索引。"
+  },
+  {
+    "category": "影视下载",
+    "name": "SkrBT",
+    "url": "https://skrbt.fun",
+    "domain": "skrbt.fun",
+    "icon": "fa-solid fa-bolt",
+    "description": "SkrBT - 热门磁力搜索引擎。"
+  },
+  {
+    "category": "影视下载",
+    "name": "BTSOW",
+    "url": "https://btsow.com",
+    "domain": "btsow.com",
+    "icon": "fa-solid fa-seedling",
+    "description": "BTSOW - 专业的BT种子搜索。"
+  },
+  {
+    "category": "影视下载",
+    "name": "BT4G",
+    "url": "https://bt4g.org",
+    "domain": "bt4g.org",
+    "icon": "fa-solid fa-network-wired",
+    "description": "BT4G - 免费的BT种子搜索节点。"
+  },
+  {
+    "category": "影视下载",
+    "name": "RARBG镜像",
+    "url": "https://rarbg.to",
+    "domain": "rarbg.to",
+    "icon": "fa-solid fa-mirror",
+    "description": "RARBG - 高质量影视资源发布站（镜像）。"
+  },
+  {
+    "category": "影视下载",
+    "name": "EZTV",
+    "url": "https://eztv.re",
+    "domain": "eztv.re",
+    "icon": "fa-solid fa-tv",
+    "description": "EZTV - 专注于电视剧资源的BT站。"
+  },
+  {
+    "category": "影视下载",
+    "name": "qBittorrent",
+    "url": "https://www.qbittorrent.org",
+    "domain": "www.qbittorrent.org",
+    "icon": "fa-solid fa-download",
+    "description": "qBittorrent - 免费开源的BitTorrent客户端，无广告。"
+  },
+  {
+    "category": "影视下载",
+    "name": "Motrix",
+    "url": "https://motrix.app",
+    "domain": "motrix.app",
+    "icon": "fa-solid fa-rocket",
+    "description": "Motrix - 全能下载工具，支持HTTP、FTP、BT、磁力链。"
+  },
+  {
+    "category": "影视下载",
+    "name": "BitComet",
+    "url": "https://www.bitcomet.com",
+    "domain": "www.bitcomet.com",
+    "icon": "fa-solid fa-comet",
+    "description": "BitComet - 比特彗星，经典高效的BT下载软件。"
+  },
+  {
+    "category": "影视下载",
+    "name": "阿里云盘",
+    "url": "https://www.aliyundrive.com",
+    "domain": "www.aliyundrive.com",
+    "icon": "fa-solid fa-cloud",
+    "description": "阿里云盘 - 速度快、不限速的云存储服务。"
+  },
+  {
+    "category": "AI 工具",
+    "name": "ChatGPT",
+    "url": "https://chat.openai.com",
+    "domain": "chat.openai.com",
+    "icon": "fa-solid fa-robot",
+    "description": "ChatGPT - OpenAI 开发的强大 AI 聊天机器人，能够进行自然语言对话。"
+  },
+  {
+    "category": "AI 工具",
+    "name": "Claude",
+    "url": "https://claude.ai",
+    "domain": "claude.ai",
+    "icon": "fa-solid fa-brain",
+    "description": "Claude - Anthropic 开发的 AI 助手，擅长长文本处理和逻辑推理。"
+  },
+  {
+    "category": "AI 工具",
+    "name": "Gemini",
+    "url": "https://gemini.google.com",
+    "domain": "gemini.google.com",
+    "icon": "fa-brands fa-google",
+    "description": "Gemini - Google 最新的多模态 AI 模型，集成多种谷歌服务。"
+  },
+  {
+    "category": "AI 工具",
+    "name": "Midjourney",
+    "url": "https://www.midjourney.com",
+    "domain": "www.midjourney.com",
+    "icon": "fa-solid fa-palette",
+    "description": "Midjourney - 强大的 AI 绘画工具，通过文字生成高质量图像。"
+  },
+  {
+    "category": "AI 工具",
+    "name": "Stable Diffusion",
+    "url": "https://stability.ai",
+    "domain": "stability.ai",
+    "icon": "fa-solid fa-image",
+    "description": "Stable Diffusion - 开源的 AI 图像生成模型，支持本地部署。"
+  },
+  {
+    "category": "AI 工具",
+    "name": "DALL-E",
+    "url": "https://openai.com/dall-e-3",
+    "domain": "openai.com",
+    "icon": "fa-solid fa-paint-brush",
+    "description": "DALL-E - OpenAI 开发的 AI 图像生成系统，理解力强。"
+  },
+  {
+    "category": "AI 工具",
+    "name": "Perplexity",
+    "url": "https://www.perplexity.ai",
+    "domain": "www.perplexity.ai",
+    "icon": "fa-solid fa-search",
+    "description": "Perplexity - 结合搜索引擎的 AI 问答工具，提供实时信息。"
+  },
+  {
+    "category": "AI 工具",
+    "name": "文心一言",
+    "url": "https://yiyan.baidu.com",
+    "domain": "yiyan.baidu.com",
+    "icon": "fa-solid fa-comment-dots",
+    "description": "文心一言 - 百度推出的知识增强大语言模型。"
+  },
+  {
+    "category": "AI 工具",
+    "name": "通义千问",
+    "url": "https://tongyi.aliyun.com",
+    "domain": "tongyi.aliyun.com",
+    "icon": "fa-solid fa-comments",
+    "description": "通义千问 - 阿里云推出的大语言模型，功能丰富。"
+  },
+  {
+    "category": "AI 工具",
+    "name": "讯飞星火",
+    "url": "https://xinghuo.xfyun.cn",
+    "domain": "xinghuo.xfyun.cn",
+    "icon": "fa-solid fa-fire",
+    "description": "讯飞星火 - 科大讯飞推出的新一代认知智能大模型。"
+  },
+  {
+    "category": "AI 工具",
+    "name": "Kimi",
+    "url": "https://kimi.moonshot.cn",
+    "domain": "kimi.moonshot.cn",
+    "icon": "fa-solid fa-moon",
+    "description": "Kimi - 月之暗面科技推出的智能助手，支持超长上下文。"
+  },
+  {
+    "category": "AI 工具",
+    "name": "豆包",
+    "url": "https://www.doubao.com",
+    "domain": "www.doubao.com",
+    "icon": "fa-solid fa-cookie-bite",
+    "description": "豆包 - 字节跳动推出的 AI 智能助手。"
+  },
+  {
+    "category": "AI 工具",
+    "name": "GitHub Copilot",
+    "url": "https://github.com/features/copilot",
+    "domain": "github.com",
+    "icon": "fa-brands fa-github",
+    "description": "GitHub Copilot - AI 编程助手，自动补全代码。"
+  },
+  {
+    "category": "AI 工具",
+    "name": "Cursor",
+    "url": "https://cursor.sh",
+    "domain": "cursor.sh",
+    "icon": "fa-solid fa-i-cursor",
+    "description": "Cursor - 集成 AI 的代码编辑器，提升编程效率。"
+  },
+  {
+    "category": "AI 工具",
+    "name": "Notion AI",
+    "url": "https://www.notion.so/product/ai",
+    "domain": "www.notion.so",
+    "icon": "fa-solid fa-pen-nib",
+    "description": "Notion AI - 集成在 Notion 中的 AI 写作助手。"
+  },
+  {
+    "category": "AI 工具",
+    "name": "Jasper",
+    "url": "https://www.jasper.ai",
+    "domain": "www.jasper.ai",
+    "icon": "fa-solid fa-pen-fancy",
+    "description": "Jasper - 专为营销人员设计的 AI 写作工具。"
+  },
+  {
+    "category": "AI 工具",
+    "name": "Copy.ai",
+    "url": "https://www.copy.ai",
+    "domain": "www.copy.ai",
+    "icon": "fa-solid fa-copy",
+    "description": "Copy.ai - 快速生成营销文案的 AI 工具。"
+  },
+  {
+    "category": "AI 工具",
+    "name": "Runway",
+    "url": "https://runwayml.com",
+    "domain": "runwayml.com",
+    "icon": "fa-solid fa-video",
+    "description": "Runway - 强大的 AI 视频编辑和生成工具。"
+  },
+  {
+    "category": "AI 工具",
+    "name": "ElevenLabs",
+    "url": "https://elevenlabs.io",
+    "domain": "elevenlabs.io",
+    "icon": "fa-solid fa-microphone-lines",
+    "description": "ElevenLabs - 最逼真的 AI 语音生成和克隆工具。"
+  },
+  {
+    "category": "AI 工具",
+    "name": "Synthesia",
+    "url": "https://www.synthesia.io",
+    "domain": "www.synthesia.io",
+    "icon": "fa-solid fa-user-tie",
+    "description": "Synthesia - 创建 AI 虚拟人视频的平台。"
+  },
+  {
+    "category": "AI 工具",
+    "name": "Hugging Face",
+    "url": "https://huggingface.co",
+    "domain": "huggingface.co",
+    "icon": "fa-solid fa-face-smile",
+    "description": "Hugging Face - AI 社区，分享模型、数据集和应用。"
+  },
+  {
+    "category": "AI 工具",
+    "name": "Replicate",
+    "url": "https://replicate.com",
+    "domain": "replicate.com",
+    "icon": "fa-solid fa-cloud",
+    "description": "Replicate - 在云端运行开源机器学习模型。"
+  },
+  {
+    "category": "AI 工具",
+    "name": "Leonardo.ai",
+    "url": "https://leonardo.ai",
+    "domain": "leonardo.ai",
+    "icon": "fa-solid fa-dragon",
+    "description": "Leonardo.ai - 专注于游戏资产生成的 AI 绘画工具。"
+  },
+  {
+    "category": "AI 工具",
+    "name": "Poe",
+    "url": "https://poe.com",
+    "domain": "poe.com",
+    "icon": "fa-solid fa-comments",
+    "description": "Poe - Quora 推出的 AI 聊天聚合平台。"
+  },
+  {
+    "category": "AI 工具",
+    "name": "Character.AI",
+    "url": "https://beta.character.ai",
+    "domain": "beta.character.ai",
+    "icon": "fa-solid fa-user-group",
+    "description": "Character.AI - 与各种 AI 角色进行对话。"
+  },
+  {
+    "category": "AI 工具",
+    "name": "Bing Chat",
+    "url": "https://www.bing.com/new",
+    "domain": "www.bing.com",
+    "icon": "fa-brands fa-microsoft",
+    "description": "Bing Chat - 微软推出的基于 GPT-4 的搜索聊天。"
+  },
+  {
+    "category": "AI 工具",
+    "name": "Bard",
+    "url": "https://bard.google.com",
+    "domain": "bard.google.com",
+    "icon": "fa-brands fa-google",
+    "description": "Bard - Google 的实验性 AI 聊天服务。"
+  },
+  {
+    "category": "AI 工具",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com",
+    "domain": "www.anthropic.com",
+    "icon": "fa-solid fa-shield-halved",
+    "description": "Anthropic - AI 安全和研究公司，Claude 的开发者。"
+  },
+  {
+    "category": "AI 工具",
+    "name": "Cohere",
+    "url": "https://cohere.com",
+    "domain": "cohere.com",
+    "icon": "fa-solid fa-building",
+    "description": "Cohere - 为企业提供的大语言模型 API。"
+  },
+  {
+    "category": "AI 工具",
+    "name": "AI 工具集",
+    "url": "https://ai-bot.cn",
+    "domain": "ai-bot.cn",
+    "icon": "fa-solid fa-toolbox",
+    "description": "AI 工具集 - 收录全网最新最全的 AI 工具。"
+  }
+]

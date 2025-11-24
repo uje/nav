@@ -89,6 +89,12 @@ nav/
 ├── static/                  # 静态资源
 │   ├── images/
 │   └── index.css            # CSS 框架
+├── scripts/
+│   └── tools/               # 工具脚本（详见 scripts/tools/README.md）
+│       ├── upload-favicons.js      # 批量上传图标到图床
+│       ├── check-links.js          # 检查链接可访问性
+│       ├── fetch-descriptions.js   # 抓取网站描述
+│       └── ...
 ├── package.json
 ├── svelte.config.js         # SvelteKit 配置
 ├── vite.config.js           # Vite 配置
