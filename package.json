@@ -21,6 +21,8 @@
     "vite": "^5.4.21"
   },
   "dependencies": {
+    "@vercel/analytics": "^1.5.0",
+    "@vercel/speed-insights": "^1.2.0",
     "cheerio": "^1.1.2",
     "node-fetch": "^3.3.2",
     "sharp": "^0.34.5"
