@@ -7,8 +7,79 @@ export const navLinks = [
     title: "在线影视",
     links: [
       {
+        name: "爱一帆",
+        url: "https://www.iyf.tv",
+        description: "爱一帆 - 海外华人首选在线视频平台，提供最新热门影视剧。",
+        icon: "fa-solid fa-sailboat",
+      },
+      {
+        name: "剧迷",
+        url: "https://gimy.tv",
+        description:
+          "This website is using a security service to protect itself from online attacks. The action you just performed triggered the security solution. There are several actions that could trigger this block including submitting a certain word or phrase, a SQL command or malformed data.",
+        icon: "fa-solid fa-clapperboard",
+      },
+      {
+        name: "茶杯狐",
+        url: "https://cupfox.app",
+        description: "茶杯狐 Cupfox - 努力让找电影变得简单。聚合全网影视资源。",
+        icon: "fa-solid fa-mug-hot",
+      },
+      {
+        name: "努努影院",
+        url: "https://nnyy.in",
+        description:
+          "努努影院提供最新高清电影、电视剧、动漫、综艺免费在线观看。",
+        icon: "fa-solid fa-video",
+      },
+      {
+        name: "奈飞工厂",
+        url: "https://www.netflixgc.com",
+        description: "奈飞工厂 - 免费观看 Netflix 热门剧集和电影，高清流畅。",
+        icon: "fa-solid fa-industry",
+      },
+      {
+        name: "华人直播",
+        url: "https://huarenok.com",
+        description: "",
+        icon: "fa-solid fa-industry",
+      },
+      {
+        name: "大师兄影视",
+        url: "https://dsxys.com",
+        description:
+          "大师兄影视(dsxys.pro)是一家免费全球影视资源在线观看平台。",
+        icon: "fa-solid fa-user-ninja",
+      },
+      {
+        name: "独播库",
+        url: "https://dbku.tv",
+        description: "独播库 - 专注于提供最新好看的电视剧，高清流畅播放。",
+        icon: "fa-solid fa-tv",
+      },
+      {
+        name: "欧乐影院",
+        url: "https://www.olevod.com",
+        description: "欧乐影院 - 面向海外华人的在线视频媒体平台。",
+        icon: "fa-solid fa-music",
+      },
+      {
+        name: "注视影视",
+        url: "https://gaze.run",
+        description:
+          "流畅简洁的观影体验，高清热门剧、番剧、冷门电影免费在线观看，尽享优质影视内容。",
+        icon: "fa-solid fa-eye",
+      },
+      {
+        name: "黑夜影视",
+        url: "https://darkvod.com",
+        description:
+          "黑夜影视 - 提供海量电影、电视剧、动漫资源，支持多清晰度在线播放。",
+        icon: "fa-solid fa-gem",
+      },
+      {
         name: "金牌影院",
-        url: "https://m.ghw9zwp5.com",
+        url: "https://sdzhgt.com",
         description:
           "金牌影院 - 免费视频搜索聚合平台，内置超过10个资源站，界面简洁操作便捷。",
         icon: "fa-solid fa-film",
@@ -21,43 +92,11 @@ export const navLinks = [
         icon: "fa-solid fa-play-circle",
       },
       {
-        name: "NO视频",
-        url: "https://www.novipnoad.com",
-        description: "NO视频 - 免费在线观看高清电影电视剧，无广告干扰。",
-        icon: "fa-solid fa-play",
-      },
-      {
         name: "厂长资源",
-        url: "https://www.czspp.com",
+        url: "https://www.czzymovie.com",
         description:
           "厂长资源 - 提供最新高清电影、电视剧、动漫、综艺免费在线观看。",
         icon: "fa-solid fa-warehouse",
-      },
-      {
-        name: "努努影院",
-        url: "https://nnyy.in",
-        description:
-          "努努影院提供最新高清电影、电视剧、动漫、综艺免费在线观看。",
-        icon: "fa-solid fa-video",
-      },
-      {
-        name: "大师兄影视",
-        url: "https://dsxys.pro",
-        description:
-          "大师兄影视(dsxys.pro)是一家免费全球影视资源在线观看平台。",
-        icon: "fa-solid fa-user-ninja",
-      },
-      {
-        name: "独播库",
-        url: "https://duboku.tv",
-        description: "独播库 - 专注于提供最新好看的电视剧，高清流畅播放。",
-        icon: "fa-solid fa-tv",
-      },
-      {
-        name: "茶杯狐",
-        url: "https://cupfox.app",
-        description: "茶杯狐 Cupfox - 努力让找电影变得简单。聚合全网影视资源。",
-        icon: "fa-solid fa-mug-hot",
       },
       {
         name: "片库网",
@@ -67,62 +106,10 @@ export const navLinks = [
         icon: "fa-solid fa-layer-group",
       },
       {
-        name: "剧迷",
-        url: "https://gimy.tv",
-        description:
-          "This website is using a security service to protect itself from online attacks. The action you just performed triggered the security solution. There are several actions that could trigger this block including submitting a certain word or phrase, a SQL command or malformed data.",
-        icon: "fa-solid fa-clapperboard",
-      },
-      {
-        name: "注视影视",
-        url: "https://gaze.run",
-        description:
-          "流畅简洁的观影体验，高清热门剧、番剧、冷门电影免费在线观看，尽享优质影视内容。",
-        icon: "fa-solid fa-eye",
-      },
-      {
-        name: "华人直播",
-        url: "https://huarenok.com",
-        description: "",
-        icon: "fa-solid fa-industry",
-      },
-      {
-        name: "爱一帆",
-        url: "https://www.iyf.tv",
-        description: "爱一帆 - 海外华人首选在线视频平台，提供最新热门影视剧。",
-        icon: "fa-solid fa-sailboat",
-      },
-      {
-        name: "黑夜影视",
-        url: "https://darkvod.com",
-        description:
-          "黑夜影视 - 提供海量电影、电视剧、动漫资源，支持多清晰度在线播放。",
-        icon: "fa-solid fa-gem",
-      },
-      {
         name: "泥视频",
         url: "https://www.nivod.cc",
         description: "泥视频 - 海外华人在线影院，提供最新高清电影、电视剧。",
         icon: "fa-solid fa-circle-play",
-      },
-      {
-        name: "欧乐影院",
-        url: "https://www.olevod.com",
-        description: "欧乐影院 - 面向海外华人的在线视频媒体平台。",
-        icon: "fa-solid fa-music",
-      },
-      {
-        name: "爱奇艺国际版",
-        url: "https://www.iq.com",
-        description:
-          "iQIYI - 观看亚洲热门电视剧、电影、综艺和动漫，提供多语言字幕。",
-        icon: "fa-solid fa-play-circle",
-      },
-      {
-        name: "奈飞工厂",
-        url: "https://www.netflixgc.com",
-        description: "奈飞工厂 - 免费观看 Netflix 热门剧集和电影，高清流畅。",
-        icon: "fa-solid fa-industry",
       },
       {
         name: "优视频",
@@ -138,10 +125,11 @@ export const navLinks = [
         icon: "fa-solid fa-tv",
       },
       {
-        name: "哔嘀影视",
-        url: "https://www.bdys.me",
-        description: "哔嘀影视 - 免费高清影视在线观看，资源丰富。",
-        icon: "fa-solid fa-b",
+        name: "爱奇艺国际版",
+        url: "https://www.iq.com",
+        description:
+          "iQIYI - 观看亚洲热门电视剧、电影、综艺和动漫，提供多语言字幕。",
+        icon: "fa-solid fa-play-circle",
       },
       {
         name: "Netflix",
