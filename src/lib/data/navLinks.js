@@ -7,10 +7,10 @@ export const navLinks = [
     title: "在线影视",
     links: [
       {
-        name: "ZRF影视",
-        url: "https://zrf.me",
+        name: "金牌影院",
+        url: "https://m.hnytsj.com",
         description:
-          "ZRF影视 - 免费视频搜索聚合平台，内置超过10个资源站，界面简洁操作便捷。",
+          "金牌影院 - 免费视频搜索聚合平台，内置超过10个资源站，界面简洁操作便捷。",
         icon: "fa-solid fa-film",
       },
       {
@@ -81,9 +81,9 @@ export const navLinks = [
         icon: "fa-solid fa-eye",
       },
       {
-        name: "奈飞工厂",
-        url: "https://netflixgc.com",
-        description: "Verifying you are human. This may take a few seconds.",
+        name: "华人直播",
+        url: "https://huarenok.com",
+        description: "",
         icon: "fa-solid fa-industry",
       },
       {
