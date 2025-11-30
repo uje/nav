@@ -42,9 +42,9 @@ export const navLinks = [
       },
       {
         name: "大师兄影视",
-        url: "https://dsxys.com",
+        url: "https://dsxys.pro",
         description:
-          "大师兄影视(dsxys.com)是一家免费全球影视资源在线观看平台。",
+          "大师兄影视(dsxys.pro)是一家免费全球影视资源在线观看平台。",
         icon: "fa-solid fa-user-ninja",
       },
       {
