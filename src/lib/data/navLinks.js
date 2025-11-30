@@ -8,7 +8,7 @@ export const navLinks = [
     links: [
       {
         name: "金牌影院",
-        url: "https://m.hnytsj.com",
+        url: "https://m.ghw9zwp5.com",
         description:
           "金牌影院 - 免费视频搜索聚合平台，内置超过10个资源站，界面简洁操作便捷。",
         icon: "fa-solid fa-film",
