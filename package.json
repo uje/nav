@@ -10,7 +10,7 @@
     "prepare": "svelte-kit sync || echo ''"
   },
   "engines": {
-    "node": "20.x"
+    "node": "22.x"
   },
   "devDependencies": {
     "@sveltejs/adapter-vercel": "^5.6.0",
