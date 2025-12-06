@@ -23,9 +23,7 @@ header {
     width: 100%;
     display: flex;
     align-items: center;
-    max-width: $breakpoint-desktop;
     margin: 0 auto;
-    padding: 0 10px;
   }
 
   .logo {
@@ -67,6 +65,7 @@ header {
   from {
     transform: rotate(0deg);
   }
+
   to {
     transform: rotate(360deg);
   }

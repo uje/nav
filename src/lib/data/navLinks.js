@@ -16,7 +16,7 @@ export const navLinks = [
         name: "剧迷",
         url: "https://gimy.tv",
         description:
-          "This website is using a security service to protect itself from online attacks. The action you just performed triggered the security solution. There are several actions that could trigger this block including submitting a certain word or phrase, a SQL command or malformed data.",
+          "免费在线观看, 免费追剧, 韩剧, 台剧, 电影",
         icon: "fa-solid fa-clapperboard",
       },
       {
@@ -41,7 +41,7 @@ export const navLinks = [
       {
         name: "华人直播",
         url: "https://huarenok.com",
-        description: "",
+        description: "海外华人在线影院",
         icon: "fa-solid fa-industry",
       },
       {
