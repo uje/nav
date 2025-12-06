@@ -9,8 +9,8 @@ header {
   width: 100%;
   z-index: $z-header;
   height: 70px;
-  @include glass-effect(0.7);
-  border-bottom: 1px solid rgba(255, 255, 255, 0.5);
+  @include glass-effect(0.95);
+  border-bottom: 1px solid var(--card-border);
   transition: $transition-fast;
   @include flex-center;
 
@@ -37,7 +37,7 @@ header {
       display: flex;
       align-items: center;
       gap: 15px;
-      color: $text-main;
+      color: var(--text-main);
       font-weight: 700;
       text-decoration: none;
     }

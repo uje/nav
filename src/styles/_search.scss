@@ -16,7 +16,7 @@
   transition: $transition-fast;
   font-size: 14px;
   font-weight: 600;
-  color: $text-main;
+  color: var(--text-main);
   font-family: inherit;
   outline: none;
 
@@ -121,6 +121,7 @@
     transform: translateY(-50px);
     opacity: 0;
   }
+
   to {
     transform: translateY(0);
     opacity: 1;
@@ -133,7 +134,7 @@
   align-items: center;
   gap: 12px;
   padding: 20px 24px;
-  border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+  border-bottom: 1px solid var(--card-border);
 
   @include tablet {
     padding: 16px 18px;
@@ -151,10 +152,10 @@
   background: transparent;
   font-size: 18px;
   font-weight: 500;
-  color: $text-main;
+  color: var(--text-main);
 
   &::placeholder {
-    color: $text-secondary;
+    color: var(--text-secondary);
     opacity: 0.6;
   }
 
@@ -171,13 +172,13 @@
   width: 36px;
   height: 36px;
   border: none;
-  background: rgba(0, 0, 0, 0.05);
+  background: var(--card-border);
   border-radius: 50%;
   cursor: pointer;
   @include flex-center;
   transition: $transition-fast;
   font-size: 18px;
-  color: $text-secondary;
+  color: var(--text-secondary);
 
   &:hover {
     background: rgba(0, 0, 0, 0.1);
@@ -227,7 +228,7 @@
 .search-empty {
   text-align: center;
   padding: 60px 20px;
-  color: $text-secondary;
+  color: var(--text-secondary);
   font-size: 15px;
 
   @include tablet {
@@ -249,11 +250,9 @@
 
   &:hover,
   &.selected {
-    background: linear-gradient(
-      135deg,
-      rgba(102, 126, 234, 0.1) 0%,
-      rgba(118, 75, 162, 0.1) 100%
-    );
+    background: linear-gradient(135deg,
+        rgba(102, 126, 234, 0.1) 0%,
+        rgba(118, 75, 162, 0.1) 100%);
     transform: translateX(4px);
   }
 
@@ -293,7 +292,7 @@
 .search-result-name {
   font-size: 16px;
   font-weight: 600;
-  color: $text-main;
+  color: var(--text-main);
   margin-bottom: 4px;
   @include text-ellipsis(1);
 
@@ -309,7 +308,7 @@
 
 .search-result-category {
   font-size: 13px;
-  color: $text-secondary;
+  color: var(--text-secondary);
   opacity: 0.8;
 
   @include tablet {

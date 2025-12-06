@@ -2,6 +2,7 @@
   import { navLinks } from "$lib/data/navLinks.js";
   import NavSection from "$lib/components/NavSection.svelte";
   import Search from "$lib/components/Search.svelte";
+  import ThemeToggle from "$lib/components/ThemeToggle.svelte";
 
   // Extract categories from navLinks
   const categories = navLinks.map((section) => section.title);
@@ -45,6 +46,7 @@
       </div>
 
       <Search />
+      <ThemeToggle />
     </div>
   </div>
   <div class="not_operational"></div>
@@ -123,7 +125,7 @@
     border-radius: 20px;
     font-size: 13px;
     font-weight: 600;
-    color: #5a6c7d;
+    color: var(--category-tab-color);
     cursor: pointer;
     transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
     white-space: nowrap;

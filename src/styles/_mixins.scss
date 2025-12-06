@@ -35,19 +35,21 @@
 }
 
 // 毛玻璃效果
-@mixin glass-effect($opacity: 0.7) {
-  background: rgba(255, 255, 255, $opacity);
+@mixin glass-effect($opacity: 0.95) {
+  background: var(--header-bg);
   backdrop-filter: blur(20px);
   -webkit-backdrop-filter: blur(20px);
 }
 
 // 文本省略
 @mixin text-ellipsis($lines: 1) {
-  @if $lines == 1 {
+  @if $lines ==1 {
     overflow: hidden;
     text-overflow: ellipsis;
     white-space: nowrap;
-  } @else {
+  }
+
+  @else {
     display: -webkit-box;
     line-clamp: $lines;
     -webkit-line-clamp: $lines;

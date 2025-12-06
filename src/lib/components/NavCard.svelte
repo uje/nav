@@ -88,17 +88,19 @@
     display: flex;
     align-items: center;
     padding: 12px 16px;
-    background: white;
+    background: var(--card-bg);
     border-radius: 8px;
     transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
-    border: 1px solid rgba(0, 0, 0, 0.06);
+    border: 1px solid var(--card-border);
     opacity: 0;
     animation: fadeInUp 0.5s ease forwards;
+    backdrop-filter: blur(10px);
   }
 
   .nav-card:hover {
     transform: translateY(-2px);
     border-color: rgba(79, 172, 254, 0.3);
+    box-shadow: var(--shadow-hover);
   }
 
   .nav-card-content {
@@ -144,7 +146,7 @@
   .nav-title {
     font-size: 15px;
     font-weight: 600;
-    color: #1a1a1a;
+    color: var(--text-title);
     white-space: nowrap;
     overflow: hidden;
     text-overflow: ellipsis;
@@ -152,7 +154,7 @@
 
   .nav-description {
     font-size: 12px;
-    color: #999;
+    color: var(--text-secondary);
     line-height: 1.4;
     display: -webkit-box;
     -webkit-line-clamp: 2;
