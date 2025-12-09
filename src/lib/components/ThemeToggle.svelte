@@ -76,10 +76,16 @@
         background: none;
         border: none;
         cursor: pointer;
-        padding: 0;
+        padding: 4px;
         display: flex;
         align-items: center;
         justify-content: center;
+        -webkit-tap-highlight-color: transparent;
+        transition: transform 0.2s ease;
+    }
+
+    .theme-toggle:active {
+        transform: scale(0.95);
     }
 
     .toggle-track {
@@ -123,8 +129,20 @@
     }
 
     @media (max-width: 768px) {
+        .theme-toggle {
+            padding: 6px;
+            min-height: 36px;
+            min-width: 36px;
+        }
+
+        /* 移动端禁用 hover 效果 */
+        .theme-toggle:hover .toggle-track {
+            transform: none;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+        }
+
         .toggle-track {
-            width: 48px;
+            width: 46px;
             height: 26px;
         }
 
@@ -134,7 +152,39 @@
         }
 
         .toggle-thumb.dark {
-            transform: translateX(22px);
+            transform: translateX(20px);
+        }
+
+        .toggle-thumb svg {
+            width: 14px;
+            height: 14px;
+        }
+    }
+
+    @media (max-width: 480px) {
+        .theme-toggle {
+            padding: 4px;
+            min-height: 32px;
+            min-width: 32px;
+        }
+
+        .toggle-track {
+            width: 42px;
+            height: 24px;
+        }
+
+        .toggle-thumb {
+            width: 20px;
+            height: 20px;
+        }
+
+        .toggle-thumb.dark {
+            transform: translateX(18px);
+        }
+
+        .toggle-thumb svg {
+            width: 12px;
+            height: 12px;
         }
     }
 </style>

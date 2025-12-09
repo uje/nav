@@ -8,7 +8,7 @@ header {
   left: 0;
   width: 100%;
   z-index: $z-header;
-  height: 70px;
+  min-height: 70px;
   @include glass-effect(0.95);
   border-bottom: 1px solid var(--card-border);
   transition: $transition-fast;
@@ -19,11 +19,13 @@ header {
   }
 
   .main {
-    height: 100%;
+    min-height: 70px;
     width: 100%;
     display: flex;
     align-items: center;
     margin: 0 auto;
+    padding: 0 30px;
+    gap: 20px;
   }
 
   .logo {
@@ -32,31 +34,62 @@ header {
     letter-spacing: -0.5px;
     display: flex;
     align-items: center;
+    flex-shrink: 0;
 
     a {
       display: flex;
       align-items: center;
-      gap: 15px;
+      gap: 12px;
       color: var(--text-main);
       font-weight: 700;
       text-decoration: none;
+      transition: opacity 0.2s;
+
+      &:active {
+        opacity: 0.7;
+      }
     }
 
     img {
       width: 36px;
       height: 36px;
-      //   filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.1));
-      //   animation: spin 6s linear infinite;
+      flex-shrink: 0;
     }
 
     span {
       @include gradient-text($primary-gradient);
+      white-space: nowrap;
+    }
+  }
+
+  // 移动端优化
+  @include mobile {
+    min-height: auto;
+
+    .main {
+      min-height: 60px;
+      padding: 10px 15px;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .logo {
+      font-size: 18px;
+
+      a {
+        gap: 8px;
+      }
+
+      img {
+        width: 28px;
+        height: 28px;
+      }
     }
   }
 
   @include tablet {
     .main {
-      padding: 0 20px;
+      padding: 0;
     }
   }
 }

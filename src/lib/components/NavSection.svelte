@@ -34,6 +34,12 @@
     width: 100%;
   }
 
+  @media (max-width: 768px) {
+    .nav-cards-container {
+      padding: 0 15px;
+    }
+  }
+
   @keyframes fadeInUp {
     from {
       opacity: 0;

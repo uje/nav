@@ -14,7 +14,7 @@
       url: link.url,
       icon: link.icon || "fa-solid fa-globe",
       category: section.title,
-    }))
+    })),
   );
 
   // 过滤搜索结果
@@ -24,10 +24,10 @@
           .filter(
             (item) =>
               item.name.toLowerCase().includes(searchKeyword.toLowerCase()) ||
-              item.category.toLowerCase().includes(searchKeyword.toLowerCase())
+              item.category.toLowerCase().includes(searchKeyword.toLowerCase()),
           )
           .slice(0, 10)
-      : []
+      : [],
   );
 
   // 打开搜索弹窗
@@ -152,5 +152,60 @@
 {/if}
 
 <style>
-  /* 组件样式继承自全局 CSS */
+  .search-trigger {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 16px;
+    background: var(--card-bg);
+    border: 1px solid var(--card-border);
+    border-radius: 20px;
+    color: var(--text-secondary);
+    font-size: 14px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    white-space: nowrap;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  .search-trigger:hover {
+    background: var(--card-hover-bg);
+    border-color: rgba(79, 172, 254, 0.5);
+    color: var(--text-main);
+  }
+
+  .search-trigger:active {
+    transform: scale(0.95);
+  }
+
+  .search-trigger i {
+    font-size: 14px;
+  }
+
+  @media (max-width: 768px) {
+    .search-trigger {
+      padding: 8px 12px;
+      font-size: 13px;
+      min-height: 36px;
+    }
+
+    .search-trigger span {
+      display: none; /* 移动端只显示图标 */
+    }
+
+    .search-trigger i {
+      font-size: 16px;
+    }
+  }
+
+  @media (max-width: 480px) {
+    .search-trigger {
+      padding: 6px 10px;
+      min-height: 32px;
+    }
+
+    .search-trigger i {
+      font-size: 15px;
+    }
+  }
 </style>
