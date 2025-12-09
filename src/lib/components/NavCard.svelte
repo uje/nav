@@ -46,13 +46,7 @@
   }
 </script>
 
-<a
-  href={link.url}
-  target="_blank"
-  rel="noopener noreferrer"
-  class="nav-card"
-  style="animation-delay: {index * 0.05}s"
->
+<a href={link.url} target="_blank" rel="noopener noreferrer" class="nav-card">
   <div class="nav-card-content">
     <div class="nav-icon-wrapper">
       {#key faviconLoaded}
@@ -92,8 +86,6 @@
     border-radius: 8px;
     transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
     border: 1px solid var(--card-border);
-    opacity: 0;
-    animation: fadeInUp 0.5s ease forwards;
     backdrop-filter: blur(10px);
   }
 
@@ -162,17 +154,6 @@
     overflow: hidden;
     text-overflow: ellipsis;
     min-height: 33px;
-  }
-
-  @keyframes fadeInUp {
-    from {
-      opacity: 0;
-      transform: translateY(10px);
-    }
-    to {
-      opacity: 1;
-      transform: translateY(0);
-    }
   }
 
   @media (max-width: 768px) {

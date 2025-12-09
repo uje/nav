@@ -8,7 +8,7 @@
   let { section, index, hideTitle = false } = $props();
 </script>
 
-<div class="nav-section" style="animation-delay: {index * 0.1}s">
+<div class="nav-section">
   {#if !hideTitle}
     <strong class="dhname" id={index + 1}>{section.title}</strong>
   {/if}
@@ -23,8 +23,6 @@
   .nav-section {
     width: 100%;
     margin-bottom: 30px;
-    opacity: 0;
-    animation: fadeInUp 0.6s ease forwards;
   }
 
   .nav-cards-container {
@@ -37,17 +35,6 @@
   @media (max-width: 768px) {
     .nav-cards-container {
       padding: 0 15px;
-    }
-  }
-
-  @keyframes fadeInUp {
-    from {
-      opacity: 0;
-      transform: translateY(20px);
-    }
-    to {
-      opacity: 1;
-      transform: translateY(0);
     }
   }
 </style>
