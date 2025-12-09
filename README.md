@@ -18,6 +18,9 @@
 - 🎨 波浪动画效果和卡片悬停效果
 - ⚡ 基于 Svelte 5 的响应式状态管理
 - 🚀 支持服务端渲染(SSR)和静态站点生成(SSG)
+- 📲 **PWA 支持** - 可安装到桌面,支持离线访问
+- 🔄 **自动更新** - Service Worker 自动检测和更新
+- 🌐 **离线缓存** - 网络优先策略,离线可用
 
 ## 开发
 
@@ -46,6 +49,14 @@ npm run build
 ```bash
 npm run preview
 ```
+
+### 生成 PWA 图标
+
+```bash
+npm run pwa:icons
+```
+
+> 从 `static/favicon.png` 生成不同尺寸的 PWA 图标
 
 ## 部署到 Vercel
 
@@ -78,18 +89,26 @@ nav/
 │   │   ├── components/      # Svelte 组件
 │   │   │   ├── NavCard.svelte
 │   │   │   ├── NavSection.svelte
-│   │   │   └── Search.svelte
-│   │   └── data/            # 数据文件
-│   │       └── navLinks.js  # 导航链接数据
+│   │   │   ├── Search.svelte
+│   │   │   ├── ThemeToggle.svelte
+│   │   │   └── PWANotification.svelte  # PWA 通知组件
+│   │   ├── data/            # 数据文件
+│   │   │   └── navLinks.js  # 导航链接数据
+│   │   └── pwa.js           # PWA 工具函数
 │   ├── routes/              # 路由页面
 │   │   ├── +layout.svelte   # 根布局
 │   │   └── +page.svelte     # 首页
 │   ├── app.html             # HTML 模板
-│   └── app.css              # 全局样式
+│   └── app.scss             # 全局样式
 ├── static/                  # 静态资源
+│   ├── icons/               # PWA 图标
+│   ├── screenshots/         # PWA 截图
 │   ├── images/
+│   ├── manifest.json        # PWA Manifest
+│   ├── sw.js                # Service Worker
 │   └── index.css            # CSS 框架
 ├── scripts/
+│   ├── generate-pwa-icons.js  # PWA 图标生成器
 │   └── tools/               # 工具脚本（详见 scripts/tools/README.md）
 │       ├── upload-favicons.js      # 批量上传图标到图床
 │       ├── check-links.js          # 检查链接可访问性
@@ -98,7 +117,8 @@ nav/
 ├── package.json
 ├── svelte.config.js         # SvelteKit 配置
 ├── vite.config.js           # Vite 配置
-└── vercel.json              # Vercel 部署配置
+├── vercel.json              # Vercel 部署配置
+└── PWA_GUIDE.md             # PWA 功能说明
 ```
 
 ## 自定义导航链接
@@ -139,6 +159,16 @@ export const navLinks = [
 - Firefox (最新版)
 - Safari (最新版)
 - Edge (最新版)
+
+## PWA 功能
+
+本项目已集成完整的 PWA 功能，支持：
+- 📱 安装到桌面/主屏幕
+- 🔄 离线访问和自动更新
+- 🌐 网络状态监控
+- 📲 原生应用体验
+
+详细说明请查看 [PWA_GUIDE.md](./PWA_GUIDE.md)
 
 ## License
 

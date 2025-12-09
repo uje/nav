@@ -4,14 +4,33 @@
     <meta charset="utf-8" />
     <meta
       name="viewport"
-      content="width=device-width, initial-scale=1, shrink-to-fit=no"
+      content="width=device-width, initial-scale=1, shrink-to-fit=no, viewport-fit=cover"
     />
+    
+    <!-- PWA Meta Tags -->
+    <meta name="theme-color" content="#4a90e2" />
+    <meta name="description" content="个人导航网站 - 快速访问常用网站和工具" />
+    
+    <!-- Apple iOS Meta Tags -->
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="导航" />
+    <link rel="apple-touch-icon" href="%sveltekit.assets%/icons/icon-192x192.png" />
+    
+    <!-- Favicon -->
     <link rel="icon" href="%sveltekit.assets%/favicon.svg" />
+    <link rel="icon" type="image/png" sizes="192x192" href="%sveltekit.assets%/icons/icon-192x192.png" />
+    
+    <!-- Manifest -->
+    <link rel="manifest" href="%sveltekit.assets%/manifest.json" />
+    
+    <!-- Stylesheets -->
     <link rel="stylesheet" href="%sveltekit.assets%/index.css" />
     <link
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
     />
+    
     %sveltekit.head%
   </head>
   <body data-sveltekit-preload-data="hover">

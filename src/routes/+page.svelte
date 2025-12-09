@@ -1,8 +1,11 @@
 <script>
+  import { onMount } from "svelte";
   import { navLinks } from "$lib/data/navLinks.js";
   import NavSection from "$lib/components/NavSection.svelte";
   import Search from "$lib/components/Search.svelte";
   import ThemeToggle from "$lib/components/ThemeToggle.svelte";
+  import PWANotification from "$lib/components/PWANotification.svelte";
+  import { registerServiceWorker, checkPWAInstallable } from "$lib/pwa.js";
 
   // Extract categories from navLinks
   const categories = navLinks.map((section) => section.title);
@@ -51,6 +54,15 @@
   function closeCategoryMenu() {
     toggleCategoryMenu();
   }
+
+  // Initialize PWA on mount
+  onMount(() => {
+    // Register Service Worker
+    registerServiceWorker();
+
+    // Check PWA installability
+    checkPWAInstallable();
+  });
 </script>
 
 <svelte:head>
@@ -160,6 +172,9 @@
 <footer class="footer text-center bg-white">
   <div class="container"></div>
 </footer>
+
+<!-- PWA Notification Component -->
+<PWANotification />
 
 <style>
   /* Desktop/Mobile visibility toggles */
