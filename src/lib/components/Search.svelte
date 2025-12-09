@@ -2,6 +2,7 @@
   import { navLinks } from "$lib/data/navLinks.js";
 
   let isModalOpen = $state(false);
+  let showModal = $state(false);
   let searchKeyword = $state("");
   let currentSelectedIndex = $state(0);
   /** @type {HTMLInputElement | undefined} */
@@ -32,17 +33,23 @@
 
   // 打开搜索弹窗
   function openModal() {
-    isModalOpen = true;
+    showModal = true;
     document.body.style.overflow = "hidden";
-    setTimeout(() => searchInput?.focus(), 100);
+    setTimeout(() => {
+      isModalOpen = true;
+      setTimeout(() => searchInput?.focus(), 100);
+    }, 10);
   }
 
   // 关闭搜索弹窗
   function closeModal() {
     isModalOpen = false;
-    document.body.style.overflow = "";
-    searchKeyword = "";
-    currentSelectedIndex = 0;
+    setTimeout(() => {
+      showModal = false;
+      document.body.style.overflow = "";
+      searchKeyword = "";
+      currentSelectedIndex = 0;
+    }, 300);
   }
 
   // 键盘导航
@@ -94,8 +101,8 @@
 </button>
 
 <!-- 搜索弹窗 -->
-{#if isModalOpen}
-  <div class="search-modal active">
+{#if showModal}
+  <div class="search-modal" class:active={isModalOpen}>
     <div
       class="search-modal-overlay"
       onclick={closeModal}

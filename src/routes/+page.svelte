@@ -12,6 +12,7 @@
 
   // State for mobile category menu
   let isCategoryMenuOpen = $state(false);
+  let showCategorySheet = $state(false);
 
   // Filter sections based on selected category
   const filteredSections = $derived(
@@ -20,11 +21,20 @@
 
   // Toggle category menu
   function toggleCategoryMenu() {
-    isCategoryMenuOpen = !isCategoryMenuOpen;
-    if (isCategoryMenuOpen) {
+    if (!isCategoryMenuOpen) {
+      // Opening
+      showCategorySheet = true;
+      setTimeout(() => {
+        isCategoryMenuOpen = true;
+      }, 10);
       document.body.style.overflow = "hidden";
     } else {
-      document.body.style.overflow = "";
+      // Closing
+      isCategoryMenuOpen = false;
+      setTimeout(() => {
+        showCategorySheet = false;
+        document.body.style.overflow = "";
+      }, 300);
     }
   }
 
@@ -34,14 +44,12 @@
    */
   function selectCategory(category) {
     selectedCategory = category;
-    isCategoryMenuOpen = false;
-    document.body.style.overflow = "";
+    toggleCategoryMenu();
   }
 
   // Close menu when clicking overlay
   function closeCategoryMenu() {
-    isCategoryMenuOpen = false;
-    document.body.style.overflow = "";
+    toggleCategoryMenu();
   }
 </script>
 
@@ -93,8 +101,8 @@
 </header>
 
 <!-- Mobile Category Action Sheet -->
-{#if isCategoryMenuOpen}
-  <div class="category-action-sheet active">
+{#if showCategorySheet}
+  <div class="category-action-sheet" class:active={isCategoryMenuOpen}>
     <!-- svelte-ignore a11y_click_events_have_key_events -->
     <div
       class="action-sheet-overlay"

@@ -62,24 +62,31 @@
   width: 100%;
   height: 100%;
   z-index: $z-modal;
-  display: none;
   opacity: 0;
+  pointer-events: none;
   transition: opacity 0.3s ease;
 
   &.active {
+    opacity: 1;
+    pointer-events: all;
+  }
+
+  // 桌面端和平板：使用 flex 居中
+  @media (min-width: 769px) {
     display: flex;
     align-items: flex-start;
     justify-content: center;
     padding-top: 10vh;
-    opacity: 1;
 
     @include tablet {
       padding-top: 5vh;
     }
+  }
 
-    @include mobile {
-      padding-top: 2vh;
-    }
+  // 移动端：不使用 flex，让子元素绝对定位
+  @include mobile {
+    display: block;
+    height: 100vh; // 确保容器高度正确
   }
 }
 
@@ -111,14 +118,33 @@
   }
 
   @include mobile {
-    width: 98%;
-    border-radius: 12px;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    width: 100%;
+    max-width: 100%;
+    border-radius: 20px 20px 0 0;
+    animation: slideUp 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    max-height: 85vh;
   }
 }
 
 @keyframes slideDown {
   from {
     transform: translateY(-50px);
+    opacity: 0;
+  }
+
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+@keyframes slideUp {
+  from {
+    transform: translateY(100%);
     opacity: 0;
   }
 
