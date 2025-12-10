@@ -28,7 +28,7 @@
   .nav-cards-container {
     display: flex;
     flex-wrap: wrap;
-    gap: 20px;
+    gap: 15px;
     width: 100%;
   }
 

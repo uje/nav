@@ -158,7 +158,7 @@
 
   @media (max-width: 768px) {
     .nav-card {
-      width: calc(50% - 6px);
+      width: calc(50% - 10px);
       height: 90px;
       padding: 10px 12px;
     }
@@ -184,12 +184,6 @@
     .nav-description {
       font-size: 11px;
       -webkit-line-clamp: 1;
-    }
-  }
-
-  @media (max-width: 480px) {
-    .nav-card {
-      width: 100%;
     }
   }
 </style>
