@@ -6,5 +6,5 @@
     </linearGradient>
   </defs>
   <rect x="32" y="32" width="448" height="448" rx="128" fill="url(#grad1)" />
-  <path d="M170 140 L170 372 L230 372 L342 190 L342 372 L402 372 L402 140 L342 140 L230 322 L230 140 Z" fill="white" />
+  <path d="M140 140 L140 372 L200 372 L312 190 L312 372 L372 372 L372 140 L312 140 L200 322 L200 140 Z" fill="white" />
 </svg>
