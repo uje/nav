@@ -202,6 +202,7 @@
     align-items: center;
     gap: 12px;
     margin-left: auto; /* 右对齐 */
+    flex-shrink: 0; /* 防止被压缩 */
   }
 
   /* Mobile Category Trigger Button */
@@ -448,7 +449,13 @@
     }
 
     .header-actions {
-      gap: 10px;
+      gap: 6px; /* 进一步减小间距 */
+    }
+
+    .mobile-category-trigger {
+      width: 34px;
+      height: 34px;
+      font-size: 16px;
     }
   }
 
@@ -460,7 +467,7 @@
     }
 
     .header-actions {
-      gap: 8px;
+      gap: 6px; /* 更小的间距 */
     }
   }
 </style>

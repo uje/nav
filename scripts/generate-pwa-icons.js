@@ -55,31 +55,15 @@ async function generateIcons() {
     for (const size of sizes) {
       const outputPath = join(outputDir, `icon-${size}x${size}.png`);
 
-      // 为了避免在安卓首屏或 Maskable Icon 模式下被裁剪，
-      // 我们将实际内容缩小到 80%，留出 20% 的安全边距
-      const contentSize = Math.floor(size * 0.8);
-      const padding = Math.floor((size - contentSize) / 2);
-      // 确保 padding 后尺寸匹配（处理奇数情况）
-      const extraPadding = size - contentSize - padding;
-
       await sharp(inputImage)
-        .resize(contentSize, contentSize, {
-          fit: "contain",
-          background: { r: 255, g: 255, b: 255, alpha: 0 },
-        })
-        .extend({
-          top: padding,
-          bottom: extraPadding,
-          left: padding,
-          right: extraPadding,
+        .resize(size, size, {
+          fit: "contain", // 使用 contain 确保完整显示，如果源图是正方形则自然铺满
           background: { r: 255, g: 255, b: 255, alpha: 0 },
         })
         .png()
         .toFile(outputPath);
 
-      console.log(
-        `✅ 生成 ${size}x${size} 图标 (内容尺寸: ${contentSize}x${contentSize})`
-      );
+      console.log(`✅ 生成 ${size}x${size} 图标`);
     }
 
     console.log("\n🎉 所有图标生成完成！");

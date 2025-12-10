@@ -5,6 +5,6 @@
       <stop offset="100%" style="stop-color:#764ba2;stop-opacity:1" />
     </linearGradient>
   </defs>
-  <rect x="32" y="32" width="448" height="448" rx="128" fill="url(#grad1)" />
+  <rect x="0" y="0" width="512" height="512" rx="128" fill="url(#grad1)" />
   <path d="M140 140 L140 372 L200 372 L312 190 L312 372 L372 372 L372 140 L312 140 L200 322 L200 140 Z" fill="white" />
 </svg>

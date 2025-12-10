@@ -3,7 +3,11 @@
 @use "mixins" as *;
 
 #content {
-  padding-top: 110px;
+  padding-top: calc(110px + env(safe-area-inset-top));
+
+  @include mobile {
+    padding-top: calc(90px + env(safe-area-inset-top)); // 移动端头部较低
+  }
 }
 
 .content-box {

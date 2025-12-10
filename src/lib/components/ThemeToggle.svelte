@@ -18,8 +18,29 @@
     function applyTheme(dark: boolean) {
         if (dark) {
             document.documentElement.setAttribute("data-theme", "dark");
+            // 更新状态栏颜色为暗色
+            updateThemeColor("#1a1a1a");
         } else {
             document.documentElement.removeAttribute("data-theme");
+            // 更新状态栏颜色为亮色
+            updateThemeColor("#ffffff");
+        }
+    }
+
+    // 更新状态栏颜色
+    function updateThemeColor(color: string) {
+        // 更新所有 theme-color meta 标签
+        const metaTags = document.querySelectorAll('meta[name="theme-color"]');
+        metaTags.forEach((tag) => {
+            tag.setAttribute("content", color);
+        });
+
+        // 如果没有 theme-color 标签，创建一个
+        if (metaTags.length === 0) {
+            const meta = document.createElement("meta");
+            meta.name = "theme-color";
+            meta.content = color;
+            document.head.appendChild(meta);
         }
     }
 
@@ -130,42 +151,13 @@
 
     @media (max-width: 768px) {
         .theme-toggle {
-            padding: 6px;
-            min-height: 36px;
-            min-width: 36px;
+            padding: 0;
         }
 
         /* 移动端禁用 hover 效果 */
         .theme-toggle:hover .toggle-track {
             transform: none;
             box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
-        }
-
-        .toggle-track {
-            width: 46px;
-            height: 26px;
-        }
-
-        .toggle-thumb {
-            width: 22px;
-            height: 22px;
-        }
-
-        .toggle-thumb.dark {
-            transform: translateX(20px);
-        }
-
-        .toggle-thumb svg {
-            width: 14px;
-            height: 14px;
-        }
-    }
-
-    @media (max-width: 480px) {
-        .theme-toggle {
-            padding: 4px;
-            min-height: 32px;
-            min-width: 32px;
         }
 
         .toggle-track {
@@ -185,6 +177,27 @@
         .toggle-thumb svg {
             width: 12px;
             height: 12px;
+        }
+    }
+
+    @media (max-width: 480px) {
+        .toggle-track {
+            width: 38px;
+            height: 22px;
+        }
+
+        .toggle-thumb {
+            width: 18px;
+            height: 18px;
+        }
+
+        .toggle-thumb.dark {
+            transform: translateX(16px);
+        }
+
+        .toggle-thumb svg {
+            width: 11px;
+            height: 11px;
         }
     }
 </style>

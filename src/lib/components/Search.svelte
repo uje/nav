@@ -191,9 +191,11 @@
 
   @media (max-width: 768px) {
     .search-trigger {
-      padding: 8px 12px;
-      font-size: 13px;
-      min-height: 36px;
+      padding: 0;
+      width: 34px;
+      height: 34px;
+      border-radius: 8px;
+      justify-content: center;
     }
 
     .search-trigger span {
@@ -207,8 +209,8 @@
 
   @media (max-width: 480px) {
     .search-trigger {
-      padding: 6px 10px;
-      min-height: 32px;
+      width: 32px;
+      height: 32px;
     }
 
     .search-trigger i {
