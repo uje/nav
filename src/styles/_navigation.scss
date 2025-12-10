@@ -7,6 +7,12 @@
 
   @include mobile {
     padding-top: calc(90px + env(safe-area-inset-top)); // 移动端头部较低
+
+    // PWA 模式下 Header 在底部
+    @media all and (display-mode: standalone) {
+      padding-top: max(20px, env(safe-area-inset-top));
+      padding-bottom: calc(80px + env(safe-area-inset-bottom));
+    }
   }
 }
 

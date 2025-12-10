@@ -98,6 +98,25 @@ header {
       padding: 0;
     }
   }
+
+  // PWA 模式下 Header 到底部 (仅移动端)
+  @media all and (display-mode: standalone) {
+    @include mobile {
+      top: auto;
+      bottom: 0;
+      border-bottom: none;
+      border-top: 1px solid var(--card-border);
+      padding-top: 0;
+      padding-bottom: env(safe-area-inset-bottom);
+      height: calc(70px + env(safe-area-inset-bottom));
+
+      .main {
+        min-height: 50px;
+        padding-top: 8px;
+        padding-bottom: 8px;
+      }
+    }
+  }
 }
 
 @keyframes spin {
