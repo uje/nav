@@ -9,7 +9,7 @@ export const navLinks = [
       {
         name: "爱一帆",
         url: "https://www.iyf.tv",
-        description: "爱一帆 - 海外华人首选在线视频平台，提供最新热门影视剧。",
+        description: "爱壹帆 - 海外华人首选在线视频平台，提供最新热门影视剧。",
         icon: "fa-solid fa-sailboat",
       },
       {
@@ -42,13 +42,13 @@ export const navLinks = [
         name: "华人直播",
         url: "https://huarenok.com",
         description: "海外华人在线影院",
-        icon: "fa-solid fa-industry",
+        icon: "fa-solid fa-satellite-dish",
       },
       {
         name: "大师兄影视",
         url: "https://dsxys.com",
         description:
-          "大师兄影视(dsxys.pro)是一家免费全球影视资源在线观看平台。",
+          "大师兄影视(dsxys.com)是一家免费全球影视资源在线观看平台。",
         icon: "fa-solid fa-user-ninja",
       },
       {
@@ -93,14 +93,14 @@ export const navLinks = [
       },
       {
         name: "厂长资源",
-        url: "https://www.czzymovie.com",
+        url: "https://cz01.tv",
         description:
           "厂长资源 - 提供最新高清电影、电视剧、动漫、综艺免费在线观看。",
         icon: "fa-solid fa-warehouse",
       },
       {
         name: "片库网",
-        url: "https://pianku.li",
+        url: "https://pianku.pro",
         description:
           "片库网 - 聚合全网高清影视资源，每日更新最新电影剧集动漫。",
         icon: "fa-solid fa-layer-group",
@@ -125,52 +125,50 @@ export const navLinks = [
         icon: "fa-solid fa-tv",
       },
       {
-        name: "爱奇艺国际版",
-        url: "https://www.iq.com",
-        description:
-          "iQIYI - 观看亚洲热门电视剧、电影、综艺和动漫，提供多语言字幕。",
+        name: "WeTV",
+        url: "https://wetv.vip",
+        description: "WeTV - 腾讯视频国际版，提供大量华语剧、东南亚剧及综艺，支持多语言字幕。",
         icon: "fa-solid fa-play-circle",
       },
       {
-        name: "Netflix",
-        url: "https://www.netflix.com",
-        description: "Netflix - 全球领先的流媒体娱乐服务，提供海量电影和剧集。",
-        icon: "fa-solid fa-n",
+        name: "芒果TV国际",
+        url: "https://www.mgtv.com",
+        description: "芒果TV国际版 - 湖南卫视旗下，综艺、剧集资源丰富，支持AI多语种配音。",
+        icon: "fa-solid fa-mango",
       },
       {
-        name: "HBO Max",
-        url: "https://www.max.com",
-        description: "HBO Max - 汇聚 HBO、华纳兄弟等顶级影视内容的流媒体平台。",
-        icon: "fa-solid fa-h",
+        name: "Viki",
+        url: "https://www.viki.com",
+        description: "Rakuten Viki - 海外最大亚洲剧流媒体平台，提供韩剧、中剧、日剧及高质量社区字幕。",
+        icon: "fa-solid fa-closed-captioning",
       },
       {
-        name: "Amazon Prime Video",
-        url: "https://www.primevideo.com",
-        description:
-          "Amazon Prime Video - 亚马逊推出的视频点播服务，原创剧集丰富。",
-        icon: "fa-brands fa-amazon",
+        name: "3Q影视",
+        url: "https://www.qqqys.com",
+        description: "3Q影视 - 资源库丰富，涵盖热门短剧及影视，加载速度快，无需注册即可观看。",
+        icon: "fa-solid fa-circle-play",
       },
       {
-        name: "Hulu",
-        url: "https://www.hulu.com",
-        description: "Hulu - 提供当季热播美剧和丰富电影资源的流媒体服务。",
-        icon: "fa-solid fa-u",
+        name: "CN影院",
+        url: "https://cnys.tv",
+        description: "CN影院 - 提供大量 1080P 高清影视资源，更新频率高，无需注册。",
+        icon: "fa-solid fa-film",
       },
       {
-        name: "Apple TV+",
-        url: "https://tv.apple.com",
-        description: "Apple TV+ - 苹果推出的原创流媒体服务，画质精良。",
-        icon: "fa-brands fa-apple",
+        name: "BiliBili国际版",
+        url: "https://www.bilibili.tv",
+        description: "BiliBili国际版 - 面向海外用户的正版动漫、综艺及影视内容平台。",
+        icon: "fa-solid fa-b",
       },
       {
-        name: "Paramount+",
-        url: "https://www.paramountplus.com",
-        description: "Paramount+ - 派拉蒙流媒体服务，提供海量电影和剧集。",
-        icon: "fa-solid fa-mountain",
+        name: "Dramacool",
+        url: "https://dramacool.com.pa",
+        description: "Dramacool - 专注亚洲剧集的免费在线平台，覆盖韩剧、中剧、泰剧，更新快。",
+        icon: "fa-solid fa-star",
       },
       {
         name: "Auete影视",
-        url: "https://auete.com",
+        url: "https://www.auete.com",
         description: "Auete影视 - 界面简洁无广告，专注于高清影视资源在线观看。",
         icon: "fa-solid fa-film",
       },
@@ -180,12 +178,6 @@ export const navLinks = [
         description:
           "电影先生 - 提供最新电影、电视剧、动漫、综艺的高清在线观看。",
         icon: "fa-solid fa-user-tie",
-      },
-      {
-        name: "COKEMV",
-        url: "https://cokemv.me",
-        description: "COKEMV - 界面简洁、播放流畅的在线影视网站。",
-        icon: "fa-solid fa-film",
       },
     ],
   },
@@ -205,10 +197,10 @@ export const navLinks = [
         icon: "fa-solid fa-tv",
       },
       {
-        name: "RARBG Proxy",
-        url: "https://www.rarbgproxy.to",
-        description: "RARBG Proxy - RARBG 的代理镜像站点。",
-        icon: "fa-solid fa-film",
+        name: "1337x",
+        url: "https://1337x.to",
+        description: "1337x - 全球知名的BT种子搜索引擎，资源种类丰富。",
+        icon: "fa-solid fa-magnifying-glass",
       },
       {
         name: "Torrends.to",
@@ -225,7 +217,7 @@ export const navLinks = [
       },
       {
         name: "TorLock",
-        url: "https://www.torlock-official.live",
+        url: "https://www.torlock.com",
         description: "TorLock - 专注于无假种子的 BT 下载站。",
         icon: "fa-solid fa-lock",
       },
@@ -234,12 +226,6 @@ export const navLinks = [
         url: "https://www.yinfans.me",
         description: "音范丝 - 精选4K蓝光原盘电影下载，高品质影迷聚集地。",
         icon: "fa-solid fa-music",
-      },
-      {
-        name: "1337x",
-        url: "https://1337x.to",
-        description: "1337x - 全球知名的BT种子搜索引擎，资源种类丰富。",
-        icon: "fa-solid fa-magnifying-glass",
       },
       {
         name: "YTS.MX",
@@ -267,34 +253,35 @@ export const navLinks = [
       },
       {
         name: "老王磁力",
-        url: "https://laowang.icu",
+        url: "https://laowangzo.top",
         description:
           "老王磁力 - 专业的磁力链接搜索引擎，索引全球最新热门BT种子。",
         icon: "fa-solid fa-magnet",
       },
       {
         name: "聚BT",
-        url: "https://jubt.net",
+        url: "https://1jubt.top",
         description: "聚BT - 聚合多个BT搜索引擎的结果。",
         icon: "fa-solid fa-layer-group",
       },
       {
         name: "磁力猫",
-        url: "https://cilimao.click",
+        url: "https://cilimao.cc",
         description: "磁力猫 - 干净无广告的磁力搜索。",
         icon: "fa-solid fa-cat",
       },
       {
         name: "磁力狗",
-        url: "https://ciligou.app",
+        url: "https://ciligou.im",
         description: "磁力狗 - 实时更新的磁力链接索引。",
         icon: "fa-solid fa-dog",
       },
       {
-        name: "SkrBT",
-        url: "https://skrbt.fun",
-        description: "SkrBT - 热门磁力搜索引擎。",
-        icon: "fa-solid fa-bolt",
+        name: "BTDigg",
+        url: "https://btdig.com",
+        description:
+          "BTDigg - 强大的 DHT 磁力搜索引擎，无需 tracker 即可搜索。",
+        icon: "fa-solid fa-magnifying-glass",
       },
       {
         name: "BTSOW",
@@ -309,10 +296,28 @@ export const navLinks = [
         icon: "fa-solid fa-network-wired",
       },
       {
-        name: "RARBG镜像",
-        url: "https://rarbg.to",
-        description: "RARBG - 高质量影视资源发布站（镜像）。",
-        icon: "fa-solid fa-mirror",
+        name: "GloDLS",
+        url: "https://glodls.to",
+        description: "GloDLS - 全球知名的综合性 BT 资源下载站。",
+        icon: "fa-solid fa-globe",
+      },
+      {
+        name: "Snowfl",
+        url: "https://snowfl.com",
+        description: "Snowfl - 极简风格的 BT 种子元搜索引擎，无广告。",
+        icon: "fa-solid fa-snowflake",
+      },
+      {
+        name: "Veoble",
+        url: "https://veoble.com",
+        description: "Veoble - 界面类似 Google 的 BT 种子搜索引擎。",
+        icon: "fa-brands fa-google",
+      },
+      {
+        name: "MagnetDL",
+        url: "https://www.magnetdl.com",
+        description: "MagnetDL - 简洁快速的磁力链接搜索引擎。",
+        icon: "fa-solid fa-magnet",
       },
       {
         name: "qBittorrent",
@@ -339,41 +344,16 @@ export const navLinks = [
         icon: "fa-solid fa-cloud",
       },
       {
-        name: "BTDigg",
-        url: "https://btdig.com",
-        description:
-          "BTDigg - 强大的 DHT 磁力搜索引擎，无需 tracker 即可搜索。",
-        icon: "fa-solid fa-magnifying-glass",
-      },
-      {
-        name: "GloDLS",
-        url: "https://glodls.to",
-        description: "GloDLS - 全球知名的综合性 BT 资源下载站。",
-        icon: "fa-solid fa-globe",
-      },
-      {
-        name: "Snowfl",
-        url: "https://snowfl.com",
-        description: "Snowfl - 极简风格的 BT 种子元搜索引擎，无广告。",
-        icon: "fa-solid fa-snowflake",
-      },
-      {
-        name: "Veoble",
-        url: "https://veoble.com",
-        description: "Veoble - 界面类似 Google 的 BT 种子搜索引擎。",
-        icon: "fa-brands fa-google",
+        name: "TorrentGalaxy",
+        url: "https://torrentgalaxy.to",
+        description: "TorrentGalaxy - 界面精美、社区活跃，提供电影、剧集、游戏等各类资源的综合 BT 站。",
+        icon: "fa-solid fa-galaxy",
       },
       {
         name: "BT4G Proxy",
         url: "https://bt4gprx.com",
         description: "BT4G Proxy - BT4G 的代理镜像站点。",
         icon: "fa-solid fa-network-wired",
-      },
-      {
-        name: "MagnetDL",
-        url: "http://www.magnetdl.com",
-        description: "MagnetDL - 简洁快速的磁力链接搜索引擎。",
-        icon: "fa-solid fa-magnet",
       },
     ],
   },
@@ -382,9 +362,9 @@ export const navLinks = [
     links: [
       {
         name: "ChatGPT",
-        url: "https://chat.openai.com",
+        url: "https://chatgpt.com",
         description:
-          "ChatGPT - OpenAI 开发的强大 AI 聊天机器人，能够进行自然语言对话。",
+          "ChatGPT - OpenAI 开发的强大 AI 聊天机器人，支持语音、图像生成及高级推理。",
         icon: "fa-solid fa-robot",
       },
       {
@@ -399,6 +379,13 @@ export const navLinks = [
         url: "https://gemini.google.com",
         description: "Gemini - Google 最新的多模态 AI 模型，集成多种谷歌服务。",
         icon: "fa-brands fa-google",
+      },
+      {
+        name: "Grok",
+        url: "https://grok.com",
+        description:
+          "Grok - xAI 开发的 AI 助手，具备实时联网搜索和长上下文能力。",
+        icon: "fa-solid fa-bolt",
       },
       {
         name: "Midjourney",
@@ -416,8 +403,8 @@ export const navLinks = [
       },
       {
         name: "DALL-E",
-        url: "https://openai.com/dall-e-3",
-        description: "DALL-E - OpenAI 开发的 AI 图像生成系统，理解力强。",
+        url: "https://openai.com/index/dall-e-3",
+        description: "DALL-E - OpenAI 的 AI 图像生成系统，已深度集成于 ChatGPT，直接对话即可生成图像。",
         icon: "fa-solid fa-paint-brush",
       },
       {
@@ -434,8 +421,8 @@ export const navLinks = [
         icon: "fa-solid fa-brain",
       },
       {
-        name: "千问",
-        url: "https://www.qianwen.com",
+        name: "通义千问",
+        url: "https://tongyi.aliyun.com",
         description: "通义千问 - 阿里云推出的大语言模型，功能丰富。",
         icon: "fa-solid fa-comments",
       },
@@ -465,7 +452,7 @@ export const navLinks = [
       },
       {
         name: "Cursor",
-        url: "https://cursor.sh",
+        url: "https://cursor.com",
         description: "Cursor - 集成 AI 的代码编辑器，提升编程效率。",
         icon: "fa-solid fa-i-cursor",
       },
@@ -536,16 +523,10 @@ export const navLinks = [
         icon: "fa-solid fa-user-group",
       },
       {
-        name: "Bing Chat",
-        url: "https://www.bing.com/new",
-        description: "Bing Chat - 微软推出的基于 GPT-4 的搜索聊天。",
+        name: "Microsoft Copilot",
+        url: "https://copilot.microsoft.com",
+        description: "Microsoft Copilot - 微软推出的 AI 助手，集成 GPT-4o 与 DALL-E，支持网络搜索。",
         icon: "fa-brands fa-microsoft",
-      },
-      {
-        name: "Bard",
-        url: "https://bard.google.com",
-        description: "Bard - Google 的实验性 AI 聊天服务。",
-        icon: "fa-brands fa-google",
       },
       {
         name: "Anthropic",
