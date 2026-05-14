@@ -79,7 +79,7 @@ export const navLinks = [
       },
       {
         name: "金牌影院",
-        url: "https://sdzhgt.com",
+        url: "https://hxgnhb.cn",
         description:
           "金牌影院 - 免费视频搜索聚合平台，内置超过10个资源站，界面简洁操作便捷。",
         icon: "fa-solid fa-film",
