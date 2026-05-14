@@ -1,50 +1,70 @@
 // ==================== 全局变量 ====================
 // 使用 CSS 自定义属性支持主题切换
 :root {
-  // 亮色主题（默认）
-  --primary-color: #4facfe;
-  --bg-color: #f0f2f5;
-  --bg-gradient-1: hsla(253, 16%, 7%, 0);
-  --bg-gradient-2: hsla(225, 39%, 30%, 0);
-  --bg-gradient-3: hsla(339, 49%, 30%, 0);
-  --card-bg: rgba(255, 255, 255, 0.8);
-  --card-border: rgba(0, 0, 0, 0.06);
-  --text-main: #1a1a1a;
-  --text-secondary: #999;
-  --text-title: #1a1a1a;
-  --header-bg: rgba(255, 255, 255, 0.95);
-  --search-bg: rgba(255, 255, 255, 0.9);
-  --search-border: rgba(0, 0, 0, 0.1);
-  --category-tab-color: #5a6c7d;
-  --shadow-sm: 0 4px 6px rgba(0, 0, 0, 0.02), 0 1px 3px rgba(0, 0, 0, 0.05);
-  --shadow-md: 0 10px 20px rgba(0, 0, 0, 0.05), 0 6px 6px rgba(0, 0, 0, 0.05);
-  --shadow-hover: 0 20px 30px rgba(0, 0, 0, 0.08), 0 10px 10px rgba(0, 0, 0, 0.05);
+  // 亮色主题（液态玻璃）
+  --primary-color: #007aff;
+  --bg-color: #f2f2f7; // iOS 浅色背景基底
+  // 流动背景渐变色，使用更明亮鲜艳的色彩模拟液态感
+  --bg-gradient-1: rgba(10, 132, 255, 0.4);
+  --bg-gradient-2: rgba(94, 92, 230, 0.3);
+  --bg-gradient-3: rgba(255, 55, 95, 0.3);
+  --bg-gradient-4: rgba(50, 173, 230, 0.4);
+
+  // 毛玻璃卡片背景（高透明度）
+  --card-bg: rgba(255, 255, 255, 0.3);
+  --card-border: rgba(255, 255, 255, 0.5); // 明显的白色边缘高光
+  --card-border-hover: rgba(255, 255, 255, 0.8);
+  
+  --text-main: #1c1c1e;
+  --text-secondary: #8e8e93;
+  --text-title: #000000;
+  
+  // 头部和搜索栏（极致毛玻璃透明度）
+  --header-bg: rgba(242, 242, 247, 0.4);
+  --search-bg: rgba(255, 255, 255, 0.4);
+  --search-border: rgba(255, 255, 255, 0.6);
+  --category-tab-color: #3a3a3c;
+  
+  // 更柔和、更弥散的阴影
+  --shadow-sm: 0 4px 12px rgba(0, 0, 0, 0.03), 0 2px 4px rgba(0, 0, 0, 0.02);
+  --shadow-md: 0 12px 24px rgba(0, 0, 0, 0.06), 0 4px 8px rgba(0, 0, 0, 0.04);
+  --shadow-hover: 0 20px 40px rgba(0, 0, 0, 0.08), 0 8px 16px rgba(0, 0, 0, 0.05);
 }
 
-// 暗色主题
+// 暗色主题（深色液态玻璃）
 [data-theme="dark"] {
-  --primary-color: #4facfe;
-  --bg-color: #0f1419;
-  --bg-gradient-1: hsla(253, 16%, 7%, 0.3);
-  --bg-gradient-2: hsla(225, 39%, 30%, 0.2);
-  --bg-gradient-3: hsla(339, 49%, 30%, 0.2);
-  --card-bg: rgba(30, 35, 42, 0.8);
+  --primary-color: #0a84ff;
+  --bg-color: #000000;
+  
+  // 深色流动背景，高饱和度暗色
+  --bg-gradient-1: rgba(10, 132, 255, 0.25);
+  --bg-gradient-2: rgba(94, 92, 230, 0.2);
+  --bg-gradient-3: rgba(255, 55, 95, 0.2);
+  --bg-gradient-4: rgba(191, 90, 242, 0.25);
+  
+  // 深色卡片
+  --card-bg: rgba(28, 28, 30, 0.4);
   --card-border: rgba(255, 255, 255, 0.1);
-  --text-main: #e6edf3;
-  --text-secondary: #8b949e;
-  --text-title: #e6edf3;
-  --header-bg: rgba(22, 27, 34, 0.95);
-  --search-bg: rgba(30, 35, 42, 0.9);
-  --search-border: rgba(255, 255, 255, 0.1);
-  --category-tab-color: #8b949e;
-  --shadow-sm: 0 4px 6px rgba(0, 0, 0, 0.3), 0 1px 3px rgba(0, 0, 0, 0.2);
-  --shadow-md: 0 10px 20px rgba(0, 0, 0, 0.4), 0 6px 6px rgba(0, 0, 0, 0.3);
-  --shadow-hover: 0 20px 30px rgba(0, 0, 0, 0.5), 0 10px 10px rgba(0, 0, 0, 0.3);
+  --card-border-hover: rgba(255, 255, 255, 0.25);
+  
+  --text-main: #f2f2f7;
+  --text-secondary: #aeaeb2;
+  --text-title: #ffffff;
+  
+  --header-bg: rgba(0, 0, 0, 0.4);
+  --search-bg: rgba(44, 44, 46, 0.5);
+  --search-border: rgba(255, 255, 255, 0.15);
+  --category-tab-color: #aeaeb2;
+  
+  // 深色阴影更重一些以区分层级
+  --shadow-sm: 0 4px 12px rgba(0, 0, 0, 0.3), 0 2px 4px rgba(0, 0, 0, 0.2);
+  --shadow-md: 0 12px 24px rgba(0, 0, 0, 0.4), 0 4px 8px rgba(0, 0, 0, 0.3);
+  --shadow-hover: 0 24px 48px rgba(0, 0, 0, 0.5), 0 12px 24px rgba(0, 0, 0, 0.4);
 }
 
 // SCSS 变量（用于兼容现有代码）
 $primary-color: var(--primary-color);
-$primary-gradient: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+$primary-gradient: linear-gradient(135deg, #007aff 0%, #5856d6 100%);
 $bg-color: var(--bg-color);
 $card-bg: var(--card-bg);
 $card-border: var(--card-border);
@@ -56,18 +76,17 @@ $shadow-sm: var(--shadow-sm);
 $shadow-md: var(--shadow-md);
 $shadow-hover: var(--shadow-hover);
 
-// 圆角
-$radius: 16px;
-$radius-sm: 8px;
-$radius-lg: 20px;
+// 圆角 - iOS 风格更圆润
+$radius: 24px;
+$radius-sm: 12px;
+$radius-lg: 32px;
 
 // 过渡
-$transition: all 0.6s cubic-bezier(0.175, 0.885, 0.32, 1.275);
-$transition-fast: all 0.3s ease;
+$transition: all 0.5s cubic-bezier(0.25, 1, 0.5, 1); // iOS spring feel
+$transition-fast: all 0.3s cubic-bezier(0.25, 1, 0.5, 1);
 
 // 字体
-$font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
-  sans-serif;
+$font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", Arial, sans-serif;
 
 // 断点
 $breakpoint-mobile: 480px;

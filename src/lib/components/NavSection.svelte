@@ -28,7 +28,8 @@
   .nav-cards-container {
     display: flex;
     flex-wrap: wrap;
-    gap: 15px;
+    justify-content: center; /* 让卡片在数量不足时居中对齐 */
+    gap: 24px; /* 增大卡片之间的间隔 */
     width: 100%;
   }
 

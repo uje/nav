@@ -18,6 +18,7 @@
 
 .content-box {
   width: 96%;
+  max-width: 1600px; // 限制最大宽度以居中内容
   margin: 0 auto;
   padding: 0 30px;
 
@@ -41,18 +42,15 @@
 
   .row {
     margin: 0 -6px;
-
-    &::after {
-      content: "";
-      display: table;
-      clear: both;
-    }
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center; // 让卡片居中显示
   }
 
   .col-xs-4 {
     padding: 6px;
     width: 33.33%;
-    float: left;
+    box-sizing: border-box;
 
     @include desktop {
       width: 50%; // 桌面一行 2 个
@@ -68,18 +66,22 @@
   }
 }
 
-// 分类标题
+// 分类标题 (液态玻璃风格)
 .dhname {
   display: block;
   width: 100%;
   font-size: 1.5rem;
   font-weight: 800;
-  color: #fff;
+  color: var(--text-title); // 适应暗色/亮色
   margin-bottom: 25px;
   position: relative;
   padding: 12px 24px;
-  border-radius: 12px;
+  border-radius: $radius-lg; // 更加圆润
   letter-spacing: 0.5px;
+  text-align: center; // 标题居中显示
+  @include glass-effect(0.8);
+  border: 1px solid var(--card-border);
+  box-shadow: $shadow-sm;
 
   @include tablet {
     font-size: 1.5rem;
@@ -87,43 +89,41 @@
   }
 }
 
-// 三色渐变背景
+// 移除原有的三色渐变背景，改用统一的玻璃效果，或者保留微微的色彩倾斜
 .dh:nth-child(3n + 1) .dhname {
-  background: linear-gradient(90deg, #4facfe 0%, #00f2fe 100%);
-  box-shadow: 0 4px 15px rgba(79, 172, 254, 0.3);
+  background: rgba(10, 132, 255, 0.15); // 轻微的蓝色调
 }
 
 .dh:nth-child(3n + 2) .dhname {
-  background: linear-gradient(90deg, #a18cd1 0%, #fbc2eb 100%);
-  box-shadow: 0 4px 15px rgba(161, 140, 209, 0.3);
+  background: rgba(191, 90, 242, 0.15); // 轻微的紫色调
 }
 
 .dh:nth-child(3n + 3) .dhname {
-  background: linear-gradient(90deg, #ff9966 0%, #ff5e62 100%);
-  box-shadow: 0 4px 15px rgba(255, 94, 98, 0.3);
+  background: rgba(255, 55, 95, 0.15); // 轻微的粉色调
 }
 
 // 导航卡片
 .nav-card {
   display: block;
   height: 110px;
-  background: $card-bg;
+  background: var(--card-bg);
   border-radius: $radius;
   color: $text-secondary;
-  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
-  border: 1px solid $card-border;
+  transition: all 0.5s cubic-bezier(0.25, 1, 0.5, 1); // 更有弹性的动画
+  border: 1px solid var(--card-border);
   text-align: center;
   position: relative;
   overflow: visible;
   opacity: 0;
   animation: fadeInUp 0.5s ease forwards;
-  backdrop-filter: blur(10px);
-  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(25px) saturate(180%);
+  -webkit-backdrop-filter: blur(25px) saturate(180%);
+  box-shadow: $shadow-sm;
 
   &:hover {
-    transform: translateY(-4px);
+    transform: translateY(-6px) scale(1.02);
     box-shadow: $shadow-hover;
-    border-color: rgba(79, 172, 254, 0.5);
+    border-color: var(--card-border-hover);
     z-index: 100;
     cursor: pointer;
   }

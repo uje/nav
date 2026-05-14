@@ -83,16 +83,19 @@
     align-items: center;
     padding: 12px 16px;
     background: var(--card-bg);
-    border-radius: 8px;
-    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    border-radius: 24px; /* iOS 26圆润风格 */
+    transition: all 0.5s cubic-bezier(0.25, 1, 0.5, 1);
     border: 1px solid var(--card-border);
-    backdrop-filter: blur(10px);
+    backdrop-filter: blur(25px) saturate(180%);
+    -webkit-backdrop-filter: blur(25px) saturate(180%);
+    box-shadow: var(--shadow-sm);
   }
 
   .nav-card:hover {
-    transform: translateY(-2px);
-    border-color: rgba(79, 172, 254, 0.3);
+    transform: translateY(-6px) scale(1.02);
+    border-color: var(--card-border-hover);
     box-shadow: var(--shadow-hover);
+    z-index: 10;
   }
 
   .nav-card-content {
