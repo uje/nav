@@ -161,7 +161,7 @@
 
   @media (max-width: 768px) {
     .nav-card {
-      width: calc(50% - 10px);
+      width: calc(50% - 6px); /* 配合 gap: 12px 保证一行两个 */
       height: 90px;
       padding: 10px 12px;
     }

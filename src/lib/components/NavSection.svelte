@@ -36,6 +36,7 @@
   @media (max-width: 768px) {
     .nav-cards-container {
       padding: 0 15px;
+      gap: 12px; /* 移动端减小间距以保证一行两个 */
     }
   }
 </style>
