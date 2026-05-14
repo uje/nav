@@ -179,6 +179,24 @@ export const navLinks = [
           "电影先生 - 提供最新电影、电视剧、动漫、综艺的高清在线观看。",
         icon: "fa-solid fa-user-tie",
       },
+      {
+        name: "泥巴影院",
+        url: "https://nbyy.cc",
+        description: "泥巴影院 - 海外华人在线影院，提供高清电影、电视剧、综艺及动漫资源。",
+        icon: "fa-solid fa-circle-dot",
+      },
+      {
+        name: "飞飞影视",
+        url: "https://ffys.top",
+        description: "飞飞影视 - 在线免费观看最新电影、电视剧、动漫，资源更新速度快。",
+        icon: "fa-solid fa-feather",
+      },
+      {
+        name: "小宝影院",
+        url: "https://xbyy.cc",
+        description: "小宝影院 - 界面清爽的在线影视平台，涵盖热门剧集与电影资源。",
+        icon: "fa-solid fa-baby",
+      },
     ],
   },
   {
