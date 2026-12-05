@@ -1,11 +1,11 @@
 <script>
   import { onMount } from "svelte";
-  import { navLinks } from "$lib/data/navLinks.js";
-  import NavSection from "$lib/components/NavSection.svelte";
-  import Search from "$lib/components/Search.svelte";
-  import ThemeToggle from "$lib/components/ThemeToggle.svelte";
-  import PWANotification from "$lib/components/PWANotification.svelte";
-  import { registerServiceWorker, checkPWAInstallable } from "$lib/pwa.js";
+  import { navLinks } from "#lib/data/navLinks.js";
+  import NavSection from "#lib/components/NavSection.svelte";
+  import Search from "#lib/components/Search.svelte";
+  import ThemeToggle from "#lib/components/ThemeToggle.svelte";
+  import PWANotification from "#lib/components/PWANotification.svelte";
+  import { registerServiceWorker, checkPWAInstallable } from "#lib/pwa.js";
 
   // Extract categories from navLinks
   const categories = navLinks.map((section) => section.title);

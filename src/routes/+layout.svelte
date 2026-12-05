@@ -1,7 +1,6 @@
 <script>
-  import Search from "$lib/components/Search.svelte";
   import { inject } from "@vercel/analytics";
-  import { injectSpeedInsights } from "@vercel/speed-insights/sveltekit";
+  import { injectSpeedInsights } from "@vercel/speed-insights/sveltekit-next";
   import "../app.scss";
 
   // 注入 Vercel Analytics

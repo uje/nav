@@ -1,5 +1,5 @@
 <script>
-  import { navLinks } from "$lib/data/navLinks.js";
+  import { navLinks } from "#lib/data/navLinks.js";
 
   let isModalOpen = $state(false);
   let showModal = $state(false);

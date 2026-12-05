@@ -1,12 +1,12 @@
 # 导航网站
 
-基于 SvelteKit 构建的现代化导航网站,支持服务端渲染和 Vercel 部署。
+基于 SvelteKit 构建的现代化导航网站,支持服务端渲染和 Vercel / Cloudflare Pages 部署。
 
 ## 技术栈
 
-- **框架**: SvelteKit 2.x (Svelte 5)
+- **框架**: SvelteKit 3.x (Svelte 5)
 - **构建工具**: Vite
-- **部署平台**: Vercel
+- **部署平台**: Vercel / Cloudflare Pages
 - **样式**: 原生 CSS + 响应式设计
 - **图标**: Font Awesome 6.4.0
 
@@ -23,6 +23,10 @@
 - 🌐 **离线缓存** - 网络优先策略,离线可用
 
 ## 开发
+
+需要 Node.js 24（见 `.node-version`）。Vercel 项目设置中的 Node.js 版本也应选择 24.x。
+
+`@vercel/analytics` 暂时固定为支持 SvelteKit 3 的 `2.1.0-canary.6`；其当前稳定版的 peerDependencies 尚未包含 SvelteKit 3。
 
 ### 安装依赖
 
@@ -80,6 +84,26 @@ vercel
 2. 在 Vercel 控制台导入项目
 3. Vercel 会自动检测 SvelteKit 并配置构建设置
 
+## 部署到 Cloudflare Pages
+
+项目同时安装两个 adapter，通过 `DEPLOY_TARGET` 选择构建目标，默认使用 Vercel（Node.js 24）。Cloudflare adapter 使用兼容 SvelteKit 3 的 8.x 版本。
+
+在 Cloudflare Pages 导入仓库，并设置：
+
+- 构建命令：`npm run build:cloudflare`
+- 构建输出目录：`.svelte-kit/cloudflare`
+- 构建环境变量：`NODE_VERSION=24`
+
+也可以设置 `DEPLOY_TARGET=cloudflare`，然后使用 `npm run build`。生产和预览环境都应使用相同的构建设置。
+
+本地构建：
+
+```bash
+npm run build:cloudflare
+```
+
+Vercel 继续使用 `npm run build`，不要在 Vercel 设置 `DEPLOY_TARGET=cloudflare`。
+
 ## 项目结构
 
 ```
@@ -115,8 +139,7 @@ nav/
 │       ├── fetch-descriptions.js   # 抓取网站描述
 │       └── ...
 ├── package.json
-├── svelte.config.js         # SvelteKit 配置
-├── vite.config.js           # Vite 配置
+├── vite.config.js           # Vite 和 SvelteKit 配置
 ├── vercel.json              # Vercel 部署配置
 └── PWA_GUIDE.md             # PWA 功能说明
 ```
