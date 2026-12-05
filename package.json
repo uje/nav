@@ -6,7 +6,10 @@
   "scripts": {
     "dev": "vite dev",
     "build": "vite build",
-    "build:cloudflare": "DEPLOY_TARGET=cloudflare vite build",
+    "build:cloudflare": "npm run cf:types && DEPLOY_TARGET=cloudflare vite build",
+    "cf:types": "wrangler types",
+    "preview:cloudflare": "wrangler dev",
+    "deploy:cloudflare": "wrangler deploy",
     "preview": "vite preview",
     "prepare": "svelte-kit sync",
     "pwa:icons": "node scripts/generate-pwa-icons.js"

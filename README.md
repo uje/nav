@@ -1,12 +1,12 @@
 # 导航网站
 
-基于 SvelteKit 构建的现代化导航网站,支持服务端渲染和 Vercel / Cloudflare Pages 部署。
+基于 SvelteKit 构建的现代化导航网站,支持服务端渲染和 Vercel / Cloudflare Workers 部署。
 
 ## 技术栈
 
 - **框架**: SvelteKit 3.x (Svelte 5)
 - **构建工具**: Vite
-- **部署平台**: Vercel / Cloudflare Pages
+- **部署平台**: Vercel / Cloudflare Workers
 - **样式**: 原生 CSS + 响应式设计
 - **图标**: Font Awesome 6.4.0
 
@@ -84,22 +84,27 @@ vercel
 2. 在 Vercel 控制台导入项目
 3. Vercel 会自动检测 SvelteKit 并配置构建设置
 
-## 部署到 Cloudflare Pages
+## 部署到 Cloudflare Workers
 
 项目同时安装两个 adapter，通过 `DEPLOY_TARGET` 选择构建目标，默认使用 Vercel（Node.js 24）。Cloudflare adapter 使用兼容 SvelteKit 3 的 8.x 版本。
 
-在 Cloudflare Pages 导入仓库，并设置：
+在 Cloudflare Workers 导入仓库，并设置：
 
 - 构建命令：`npm run build:cloudflare`
-- 构建输出目录：`.svelte-kit/cloudflare`
+- 部署命令：`npm run deploy:cloudflare`
+- 非生产分支部署命令（如启用）：`npx wrangler versions upload`
+- Worker 名称：`nav`（与 `wrangler.jsonc` 保持一致）
 - 构建环境变量：`NODE_VERSION=24`
 
-也可以设置 `DEPLOY_TARGET=cloudflare`，然后使用 `npm run build`。生产和预览环境都应使用相同的构建设置。
+`wrangler.jsonc` 定义 Worker 入口和静态资源目录，无需填写 Pages 输出目录。构建脚本会先运行 `wrangler types` 生成类型文件，再构建 Worker；类型文件不提交到 Git。不要再使用 `wrangler types --check && vite build`，因为干净检出中尚无类型文件可供检查。
+
+如果平台之前自动生成过构建配置，请将构建命令替换为上面的 `npm run build:cloudflare`，并确认使用最新提交。
 
 本地构建：
 
 ```bash
 npm run build:cloudflare
+npm run preview:cloudflare
 ```
 
 Vercel 继续使用 `npm run build`，不要在 Vercel 设置 `DEPLOY_TARGET=cloudflare`。
@@ -140,6 +145,7 @@ nav/
 │       └── ...
 ├── package.json
 ├── vite.config.js           # Vite 和 SvelteKit 配置
+├── wrangler.jsonc           # Cloudflare Workers 部署配置
 ├── vercel.json              # Vercel 部署配置
 └── PWA_GUIDE.md             # PWA 功能说明
 ```
